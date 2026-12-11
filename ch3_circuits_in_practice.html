@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 3 Circuits in Practice · HKDSE Book 4 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="ch3">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="ch1_electrostatics.html">Ch 1</a>
+        <a class="nav-link" href="ch2_current_voltage_resistance.html">Ch 2</a>
+        <a class="nav-link active" href="ch3_circuits_in_practice.html">Ch 3</a>
+        <a class="nav-link" href="ch4_domestic_electricity.html">Ch 4</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series">Physics at Work for HKDSE · Book 4 Lesson Worksheet</div>
+          <h1 class="ws-ch-title">Chapter 3 · Circuits in Practice</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s3-1">3.1 Analysing circuit</a>
+        <a href="#s3-2">3.2 Practical ammeters, voltmeters &amp; batteries</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.1 ANALYSING CIRCUIT                                -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-1">
+        <div class="sec-banner"><span class="sec-num">3.1</span><h2 class="sec-name">Analysing circuit</h2></div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title">Short circuit</h3></div>
+          <ol class="ws-list">
+            <li>When a connecting wire (almost <span class="blank-wrap"><input class="blank" data-id="31a1" data-ans="zero|0" style="width:70px;" /><span class="teacher-ans">zero</span></span> resistance) is added in parallel across a bulb, a <span class="blank-wrap"><input class="blank" data-id="31a2" data-ans="short circuit" style="width:120px;" /><span class="teacher-ans">short circuit</span></span> is formed. Almost all current bypasses the bulb, so the bulb goes out and battery current increases.</li>
+            <li>If a component is shorted, total circuit current will <span class="blank-wrap"><input class="blank" data-id="31a3" data-ans="increase" style="width:90px;" /><span class="teacher-ans">increase</span></span>. The circuit may become very <span class="blank-wrap"><input class="blank" data-id="31a4" data-ans="hot" style="width:65px;" /><span class="teacher-ans">hot</span></span> and cause a fire.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 1</span></div>
+            <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+              <div style="flex:1; min-width:230px;">
+                Two identical bulbs <strong>P</strong> and <strong>Q</strong> are in series across a battery. A switch S is connected in parallel across bulb Q (initially open).
+              </div>
+              <div class="diagram-card" style="padding:8px; min-width:220px;">
+                <svg viewBox="0 0 260 130" style="max-width:230px;">
+                  <rect x="35" y="22" width="190" height="72" rx="6" fill="none" stroke="#1e293b" stroke-width="2.2" />
+                  <!-- Battery top -->
+                  <rect x="115" y="10" width="30" height="24" fill="#ffffff" />
+                  <line x1="124" y1="10" x2="124" y2="34" stroke="#0f172a" stroke-width="2.4" />
+                  <line x1="136" y1="16" x2="136" y2="28" stroke="#0f172a" stroke-width="4.5" />
+                  <!-- Bulb P & Q on bottom -->
+                  <circle cx="90" cy="94" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+                  <line x1="81" y1="85" x2="99" y2="103" stroke="#0f172a" stroke-width="1.6" />
+                  <line x1="99" y1="85" x2="81" y2="103" stroke="#0f172a" stroke-width="1.6" />
+                  <text x="90" y="75" text-anchor="middle" font-size="12" font-weight="700">P</text>
+
+                  <circle cx="170" cy="94" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+                  <line x1="161" y1="85" x2="179" y2="103" stroke="#0f172a" stroke-width="1.6" />
+                  <line x1="179" y1="85" x2="161" y2="103" stroke="#0f172a" stroke-width="1.6" />
+                  <text x="170" y="75" text-anchor="middle" font-size="12" font-weight="700">Q</text>
+
+                  <!-- Parallel bypass switch across Q -->
+                  <path d="M 140 94 L 140 120 L 160 120" fill="none" stroke="#c81e1e" stroke-width="2" />
+                  <path d="M 182 120 L 200 120 L 200 94" fill="none" stroke="#c81e1e" stroke-width="2" />
+                  <line x1="160" y1="120" x2="179" y2="111" stroke="#c81e1e" stroke-width="2.2" />
+                  <text x="212" y="122" font-size="11.5" font-weight="700" fill="#c81e1e">S</text>
+                </svg>
+              </div>
+            </div>
+            <div class="qc-solution">
+              <div>(a) Initially (switch open), brightness of P is <span class="blank-wrap"><input class="blank" data-id="3qc1a" data-ans="the same as|equal to" style="width:110px;" /><span class="teacher-ans">the same as</span></span> that of Q.</div>
+              <div style="margin-top:6px;">(b)(i) When switch S is closed, Q is <span class="blank-wrap"><input class="blank" data-id="3qc1b1" data-ans="short-circuited|shorted" style="width:120px;" /><span class="teacher-ans">short-circuited</span></span> and the current through it is <span class="blank-wrap"><input class="blank" data-id="3qc1b2" data-ans="zero|0" style="width:65px;" /><span class="teacher-ans">zero</span></span>. As a result, Q <span class="blank-wrap"><input class="blank" data-id="3qc1b3" data-ans="goes out|turns off|dims to zero" style="width:105px;" /><span class="teacher-ans">goes out</span></span>.</div>
+              <div style="margin-top:6px;">(b)(ii) Total resistance <span class="blank-wrap"><input class="blank" data-id="3qc1b4" data-ans="decreases" style="width:90px;" /><span class="teacher-ans">decreases</span></span> and battery current <span class="blank-wrap"><input class="blank" data-id="3qc1b5" data-ans="increases" style="width:90px;" /><span class="teacher-ans">increases</span></span>. As a result, P <span class="blank-wrap"><input class="blank" data-id="3qc1b6" data-ans="becomes brighter|gets brighter" style="width:130px;" /><span class="teacher-ans">becomes brighter</span></span>.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title">Potential divider</h3></div>
+          <p style="margin:0 0 8px;">A potential divider produces a required output voltage using resistors (or a uniform resistance wire) in suitable ratio:</p>
+          <div class="math-box">
+            Two resistors: <span class="math-var">V</span><sub>out</sub> = <span class="frac"><span class="num"><span class="math-var">R</span><sub>2</sub></span><span class="den"><span class="math-var">R</span><sub>1</sub> + <span class="math-var">R</span><sub>2</sub></span></span> <span class="math-var">V</span><sub>in</sub>
+            &nbsp;&nbsp;|&nbsp;&nbsp;
+            Uniform wire: <span class="math-var">V</span><sub>out</sub> = <span class="frac"><span class="num"><span class="math-var">l</span><sub>2</sub></span><span class="den"><span class="math-var">l</span><sub>1</sub> + <span class="math-var">l</span><sub>2</sub></span></span> <span class="math-var">V</span><sub>in</sub>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="c3-qc2-sol">👁️ Show Model Steps</button>
+            </div>
+            <div>A 220-V supply is connected across uniform resistance wire PQ (total resistance 100 &Omega;). Sliding contact S taps output voltage <em>V</em><sub>out</sub> across PS. Estimate the ratio of lengths <strong>PS : SQ</strong> when <em>V</em><sub>out</sub> = 160 V.</div>
+            <div class="qc-solution">
+              Ratio PS : SQ = <span class="blank-wrap"><input class="blank" data-id="3qc2" data-ans="8 : 3|8:3" style="width:85px;" placeholder="a : b" /><span class="teacher-ans">8 : 3</span></span>
+              <div id="c3-qc2-sol" class="model-sol teacher-reveal hidden">
+                V_PS = 160 V ⇒ V_SQ = 220 − 160 = 60 V. Since R ∝ l for a uniform wire, PS : SQ = V_PS : V_SQ = 160 : 60 = 8 : 3.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title">Redrawing a complicated resistor network</h3></div>
+          <div class="expt-box">
+            <div class="expt-title">3 Golden Rules for Redrawing (Combine with CBE_401 Colouring!)</div>
+            <ul class="ws-list">
+              <li>Colour all connected ideal wires with the same colour (equipotential nodes).</li>
+              <li>Wires can be lengthened or shortened; two junctions joined by a bare wire can be merged into one node.</li>
+              <li>Place resistors cleanly horizontally/vertically and double-check every resistor still sits between the exact same two node colours.</li>
+            </ul>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="c3-qc3-sol">👁️ Show Redrawn Answers</button>
+            </div>
+            <div>Find the equivalent resistance <em>R</em><sub>eq</sub> across A and B when each resistor has resistance <strong>2 &Omega;</strong>:</div>
+            <div style="margin-top:6px;">
+              <strong>(a)</strong> Network where R₁ and R₃ share the same pair of nodes (in parallel), connected in series with R₂, and that whole branch is in parallel with R₄:<br/>
+              <em>R</em><sub>eq</sub> of R₁ and R₃ = <span class="blank-wrap"><input class="blank" data-id="3qc3a1" data-ans="1|1 ohm" style="width:55px;" /><span class="teacher-ans">1</span></span> &Omega;; Overall <em>R</em><sub>eq</sub> = <span class="blank-wrap"><input class="blank" data-id="3qc3a2" data-ans="1.2|1.2 ohm" style="width:65px;" /><span class="teacher-ans">1.2</span></span> &Omega;.
+            </div>
+            <div style="margin-top:8px;">
+              <strong>(b)</strong> 5-resistor network that redraws into three parallel branches across A and B: (R₁ + R₂) ∥ R₃ ∥ (R₄ + R₅):<br/>
+              Overall <em>R</em><sub>eq</sub> = <span class="blank-wrap"><input class="blank" data-id="3qc3b" data-ans="1|1 ohm" style="width:60px;" /><span class="teacher-ans">1</span></span> &Omega;.
+            </div>
+            <div class="canvas-shell" style="margin-top:10px;">
+              <div class="canvas-bar no-print">
+                <div class="pen-group">
+                  <span>Scratch Pad (Redraw &amp; Colour Nodes):</span>
+                  <button class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                  <button class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                  <button class="pen-dot" data-color="#d97706" style="background:#d97706;"></button>
+                  <button class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+                </div>
+                <button class="btn btn-sm btn-canvas-clear">Clear</button>
+              </div>
+              <canvas class="draw-pad" width="760" height="150"></canvas>
+            </div>
+            <div id="c3-qc3-sol" class="model-sol teacher-reveal hidden">
+              (a) (R₁ ∥ R₃) = 2 ∥ 2 = 1 Ω; in series with R₂ (2 Ω) gives 3 Ω; in parallel with R₄ (2 Ω): R_eq = (3×2)/(3+2) = 1.2 Ω.<br/>
+              (b) Branches are 4 Ω, 2 Ω, 4 Ω in parallel ⇒ 1/R_eq = 1/4 + 1/2 + 1/4 = 1 ⇒ R_eq = 1 Ω.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.2 PRACTICAL METERS & BATTERIES                     -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-2">
+        <div class="sec-banner"><span class="sec-num">3.2</span><h2 class="sec-name">Practical ammeters, voltmeters and batteries</h2></div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title">Effects of practical ammeter and voltmeter</h3></div>
+          <ol class="ws-list">
+            <li>A practical ammeter has a non-zero <span class="blank-wrap"><input class="blank" data-id="32a1" data-ans="internal" style="width:85px;" /><span class="teacher-ans">internal</span></span> resistance <em>R</em><sub>A</sub>, which reduces circuit current. A good ammeter has very <span class="blank-wrap"><select class="blank-select" data-id="32a2" data-ans="low"><option value="">--</option><option>high</option><option>low</option></select><span class="teacher-ans">low</span></span> resistance; an ideal ammeter has <span class="blank-wrap"><input class="blank" data-id="32a3" data-ans="zero|0" style="width:65px;" /><span class="teacher-ans">zero</span></span> resistance.</li>
+            <li>Connecting a practical voltmeter across resistor P makes their equivalent resistance <span class="blank-wrap"><select class="blank-select" data-id="32a4" data-ans="lower"><option value="">--</option><option>higher</option><option>lower</option></select><span class="teacher-ans">lower</span></span> than <em>R</em><sub>P</sub>, so a voltmeter <span class="blank-wrap"><input class="blank" data-id="32a5" data-ans="reduces|lowers|decreases" style="width:85px;" /><span class="teacher-ans">reduces</span></span> the voltage across the component. A good voltmeter has very <span class="blank-wrap"><select class="blank-select" data-id="32a6" data-ans="high"><option value="">--</option><option>high</option><option>low</option></select><span class="teacher-ans">high</span></span> resistance; an ideal voltmeter has <span class="blank-wrap"><input class="blank" data-id="32a7" data-ans="infinite" style="width:80px;" /><span class="teacher-ans">infinite</span></span> resistance.</li>
+            <li>If an ideal voltmeter is connected in series in a circuit, an <span class="blank-wrap"><input class="blank" data-id="32a8" data-ans="open circuit" style="width:110px;" /><span class="teacher-ans">open circuit</span></span> is formed; its reading is not <span class="blank-wrap"><input class="blank" data-id="32a9" data-ans="zero|0" style="width:65px;" /><span class="teacher-ans">zero</span></span>, but equals the e.m.f. of the battery!</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4 (Voltmeter-Ammeter Method)</span>
+              <button class="btn btn-sm no-print" data-toggle="c3-qc4-sol">👁️ Show Full Working</button>
+            </div>
+            <div>Two connections measure resistance <em>R</em> = 1000 &Omega; using a 12-V supply, an ammeter (<em>R</em><sub>A</sub> = 1 &Omega;) and a voltmeter (<em>R</em><sub>V</sub> = 1000 &Omega;). Measured <em>R</em> = <em>V</em> / <em>I</em>.</div>
+            <div class="diagram-row" style="margin:10px 0;">
+              <div class="diagram-card">
+                <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;">Circuit P (Voltmeter across R only)</div>
+                <svg viewBox="0 0 280 120" style="max-width:265px;">
+                  <rect x="28" y="28" width="224" height="72" rx="6" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <text x="140" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">12 V supply</text>
+                  <circle cx="80" cy="28" r="14" fill="#ffffff" stroke="#0f3d7a" stroke-width="2" />
+                  <text x="80" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">A</text>
+                  <rect x="145" y="16" width="66" height="24" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                  <text x="178" y="32" text-anchor="middle" font-size="12" font-weight="700">R</text>
+                  <path d="M 130 28 L 130 68 L 164 68" fill="none" stroke="#2563eb" stroke-width="1.8" />
+                  <path d="M 192 68 L 226 68 L 226 28" fill="none" stroke="#2563eb" stroke-width="1.8" />
+                  <circle cx="178" cy="68" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+                  <text x="178" y="73" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">V</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;">Circuit Q (Voltmeter across A + R)</div>
+                <svg viewBox="0 0 280 120" style="max-width:265px;">
+                  <rect x="28" y="28" width="224" height="72" rx="6" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <text x="140" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">12 V supply</text>
+                  <circle cx="95" cy="28" r="14" fill="#ffffff" stroke="#0f3d7a" stroke-width="2" />
+                  <text x="95" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">A</text>
+                  <rect x="145" y="16" width="66" height="24" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                  <text x="178" y="32" text-anchor="middle" font-size="12" font-weight="700">R</text>
+                  <path d="M 60 28 L 60 68 L 126 68" fill="none" stroke="#2563eb" stroke-width="1.8" />
+                  <path d="M 154 68 L 226 68 L 226 28" fill="none" stroke="#2563eb" stroke-width="1.8" />
+                  <circle cx="140" cy="68" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+                  <text x="140" y="73" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">V</text>
+                </svg>
+              </div>
+            </div>
+            <div class="qc-solution">
+              (a) <span class="blank-wrap"><select class="blank-select" data-id="3qc4a" data-ans="Circuit Q"><option value="">--</option><option>Circuit P</option><option>Circuit Q</option></select><span class="teacher-ans">Circuit Q</span></span> is more suitable for measuring a <strong>high</strong> resistance.<br/>
+              (b) In Circuit P: measured <em>R</em> = <span class="blank-wrap"><input class="blank" data-id="3qc4b1" data-ans="500|500 ohm" style="width:75px;" /><span class="teacher-ans">500</span></span> &Omega; (huge 50% error!). In Circuit Q: measured <em>R</em> = <span class="blank-wrap"><input class="blank" data-id="3qc4b2" data-ans="1001|1001 ohm" style="width:75px;" /><span class="teacher-ans">1001</span></span> &Omega; (only 0.1% error!).
+              <div id="c3-qc4-sol" class="model-sol teacher-reveal hidden">
+                Circuit P: R_eq(R∥V) = 500 Ω ⇒ I = 12/501 = 0.02395 A, V = 11.98 V ⇒ V/I = 500 Ω.<br/>
+                Circuit Q: I = 12/1001 = 0.01199 A, V = 12 V ⇒ V/I = 1001 Ω ≈ 1000 Ω.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title">Internal resistance of a power source</h3></div>
+          <ol class="ws-list">
+            <li>When a lamp is connected to a battery, the voltage across the battery <span class="blank-wrap"><select class="blank-select" data-id="32b1" data-ans="drops"><option value="">--</option><option>rises</option><option>drops</option></select><span class="teacher-ans">drops</span></span> due to the <span class="blank-wrap"><input class="blank" data-id="32b2" data-ans="internal" style="width:85px;" /><span class="teacher-ans">internal</span></span> resistance <em>r</em> of the battery.</li>
+            <li>This actual output voltage is called the <span class="blank-wrap"><input class="blank" data-id="32b3" data-ans="terminal" style="width:85px;" /><span class="teacher-ans">terminal</span></span> voltage: <div class="math-box">&varepsilon; = <span class="math-var">V</span> + <span class="math-var">Ir</span></div></li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="c3-qc5-sol">👁️ Show Model Steps</button>
+            </div>
+            <div>An ideal voltmeter directly across a power source reads <strong>12 V</strong>. When a <strong>10-&Omega;</strong> resistor is connected across the source, the voltmeter reading drops to <strong>9 V</strong>. Find the internal resistance <em>r</em>.</div>
+            <div class="qc-solution">
+              &varepsilon; = <span class="blank-wrap"><input class="blank" data-id="3qc5_1" data-ans="12|12 V" style="width:55px;" /><span class="teacher-ans">12</span></span> V; Terminal voltage <em>V</em> = <span class="blank-wrap"><input class="blank" data-id="3qc5_2" data-ans="9|9 V" style="width:55px;" /><span class="teacher-ans">9</span></span> V; Current <em>I</em> = <span class="blank-wrap"><input class="blank" data-id="3qc5_3" data-ans="0.9|0.9 A" style="width:60px;" /><span class="teacher-ans">0.9</span></span> A; Internal resistance <em>r</em> = <span class="blank-wrap"><input class="blank" data-id="3qc5_4" data-ans="3.33|3.33 ohm|10/3" style="width:70px;" /><span class="teacher-ans">3.33</span></span> &Omega;.
+              <div id="c3-qc5-sol" class="model-sol teacher-reveal hidden">
+                I = V / R = 9 / 10 = 0.9 A. By ε = V + Ir ⇒ 12 = 9 + (0.9)r ⇒ r = 3 / 0.9 = 3.33 Ω.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="ch2_current_voltage_resistance.html" style="color:var(--oxford); font-weight:700; text-decoration:none;">← Prev: Chapter 2</a>
+        <span>Oxford Physics at Work for HKDSE · Book 4 Chapter 3</span>
+        <a href="ch4_domestic_electricity.html" style="color:var(--oxford); font-weight:700; text-decoration:none;">Next: Chapter 4 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="shared.js"></script>
+</body>
+</html>
