@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HKDSE Physics Book 4 (Ch 1–8) · Interactive Lesson Worksheets Hub</title>
+  <title>HKDSE Physics · Interactive Lesson Worksheets Hub (Book 1 &amp; Book 4)</title>
   <link rel="stylesheet" href="shared.css" />
 </head>
 <body>
@@ -11,14 +11,8 @@
     <div class="toolbar-inner">
       <div class="nav-links">
         <a class="nav-link active" href="index.html">📚 Hub</a>
-        <a class="nav-link" href="ch1_electrostatics.html">Ch 1</a>
-        <a class="nav-link" href="ch2_current_voltage_resistance.html">Ch 2</a>
-        <a class="nav-link" href="ch3_circuits_in_practice.html">Ch 3</a>
-        <a class="nav-link" href="ch4_domestic_electricity.html">Ch 4</a>
-        <a class="nav-link" href="ch5_magnetic_fields.html">Ch 5</a>
-        <a class="nav-link" href="ch6_magnetic_force.html">Ch 6</a>
-        <a class="nav-link" href="ch7_electromagnetic_induction.html">Ch 7</a>
-        <a class="nav-link" href="ch8_transformers_transmission.html">Ch 8</a>
+        <a class="nav-link" href="#book1">🔥 Book 1 (Ch 1–5)</a>
+        <a class="nav-link" href="#book4">⚡ Book 4 (Ch 1–8)</a>
       </div>
       <div class="toolbar-actions">
         <button id="btn-theme" class="btn">🌙 Dark</button>
@@ -30,19 +24,101 @@
     <main class="sheet">
       <header class="ws-masthead">
         <div>
-          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第四册完整互动工作纸套装" data-i18n-mode="inline">Physics at Work for HKDSE · Oxford Book 4 (Complete Interactive Suite)</div>
-          <h1 class="ws-ch-title" data-zh="课堂工作纸总控台 · 第四册 电磁学 (Ch 1–8)" data-i18n-mode="block">Lesson Worksheets Hub · Book 4 Electricity &amp; Magnetism (Ch 1–8)</h1>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 1:1 完整逐条互动课堂工作纸套装" data-i18n-mode="inline">Physics at Work for HKDSE · Oxford 1:1 Complete Interactive Worksheets</div>
+          <h1 class="ws-ch-title" data-zh="课堂工作纸总控台 · Book 1 热和气体 + Book 4 电磁学" data-i18n-mode="block">Lesson Worksheets Hub · Book 1 Heat &amp; Gases + Book 4 E&amp;M</h1>
         </div>
-        <div class="score-pill" id="hub-total-pill" data-zh="全套 8 章 · 支持 英文 / 中英对照 / 中文 自由切换" data-i18n-mode="inline">8 Complete Chapters · EN / Bilingual / 中文</div>
+        <div class="score-pill" id="hub-total-pill" data-zh="全套 13 章 · 支持 EN / 中英 / 中文 自由切换" data-i18n-mode="inline">13 Complete Chapters · EN / Bilingual / 中文</div>
       </header>
 
-      <p style="margin-top:0; color:var(--muted); font-size:14px;" data-zh="基于牛津 Book 4 课堂工作纸（lsn_ws_401 – lsn_ws_408）及官方答案重构。每章均支持<strong>英文 / 中英对照 / 中文</strong>三种模式随时切换，内置高清矢量电路与磁场图、智能中英双语自动判分、Quick Check 分步提示、互动四色画板、一键切换<strong>教师红字答案</strong>以及整洁 A4 打印。">
-        Cleanly reconstructed from Oxford Book 4 Lesson Worksheets (<code>lsn_ws_401</code> – <code>lsn_ws_408</code>) and official answer keys. Every chapter supports instant switching between <strong>EN / Bilingual (中英) / Chinese (中文)</strong> modes, crisp vector SVG diagrams, bilingual auto-grading, step-by-step Quick Check hints, drawing pads, one-click <strong>Teacher Answer Key</strong> mode, and clean A4 printing.
+      <p style="margin-top:0; color:var(--muted); font-size:14px;" data-zh="严格按牛津 HKDSE 物理原版课堂工作纸（Book 1 <code>lsn_ws_101–105</code> &amp; Book 4 <code>lsn_ws_401–408</code>）及官方答案 1:1 逐条编号重构。每章均支持<strong>英文 / 中英对照 / 中文</strong>三种模式随时切换，内置高清矢量图示、智能中英双语自动判分、Quick Check 分步提示、互动四色画板、一键切换<strong>教师红字答案</strong>以及整洁 A4 打印。">
+        Strictly reconstructed 1:1 item-by-item from Oxford HKDSE Lesson Worksheets (Book 1 <code>lsn_ws_101–105</code> &amp; Book 4 <code>lsn_ws_401–408</code>) and official answer keys. Every chapter supports instant switching between <strong>EN / Bilingual (中英) / Chinese (中文)</strong> modes, crisp vector SVG diagrams, bilingual auto-grading, step-by-step Quick Check hints, drawing pads, one-click <strong>Teacher Answer Key</strong> mode, and clean A4 printing.
       </p>
 
-      <div class="sec-banner" style="margin-top:18px; margin-bottom:10px;">
+      <nav class="sec-nav no-print" style="margin-bottom:18px;">
+        <a href="#book1" data-zh="🔥 Book 1 · 热和气体 (Ch 1–5)" data-i18n-mode="inline">🔥 Book 1 · Heat and Gases (Ch 1–5)</a>
+        <a href="#book4" data-zh="⚡ Book 4A · 电学 (Ch 1–4)" data-i18n-mode="inline">⚡ Book 4A · Electricity (Ch 1–4)</a>
+        <a href="#book4b" data-zh="🧲 Book 4B · 磁学与电磁感应 (Ch 5–8)" data-i18n-mode="inline">🧲 Book 4B · Magnetism &amp; Induction (Ch 5–8)</a>
+      </nav>
+
+      <div id="book1" class="sec-banner" style="margin-top:12px; margin-bottom:10px;">
+        <span class="sec-num">B1</span>
+        <h2 class="sec-name" data-zh="第一册 · 热和气体（第 1–5 课）" data-i18n-mode="inline">Book 1 · Heat and Gases (Chapters 1–5)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="b1_ch1_temperature_thermometers.html" data-ch="b1ch1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 1 课" data-i18n-mode="inline">Book 1 · Ch 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="温度与温度计" data-i18n-mode="inline">Temperature and Thermometers</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 温度与摄氏温标校准 · 1.2 各类温度计及其特性">
+              1.1 Temperature &amp; Celsius scale calibration · 1.2 Types of thermometers
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b1_ch2_internal_energy_transfer.html" data-ch="b1ch2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 2 课" data-i18n-mode="inline">Book 1 · Ch 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="内能、热与热传递" data-i18n-mode="inline">Internal Energy, Heat &amp; Transfer</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 内能与能量转移 · 2.2 传导 · 2.3 对流 · 2.4 辐射与真空瓶">
+              2.1 Internal energy &amp; heat · 2.2 Conduction · 2.3 Convection · 2.4 Radiation
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b1_ch3_heat_capacity.html" data-ch="b1ch3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 3 课" data-i18n-mode="inline">Book 1 · Ch 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="温度变化与热容量" data-i18n-mode="inline">Temperature Change &amp; Heat Capacity</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 功率与焦耳计 · 3.2 热容量与比热容量 · 3.3 混合法与水的高比热容量">
+              3.1 Power &amp; joulemeter · 3.2 Heat &amp; specific heat capacity · 3.3 Mixtures &amp; water
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b1_ch4_change_of_state.html" data-ch="b1ch4">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 4 课" data-i18n-mode="inline">Book 1 · Ch 4</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="物态的改变" data-i18n-mode="inline">Change of State</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="4.1 潜热与加热/冷却曲线 · 4.2 熔解与汽化比潜热 · 4.3 蒸发与沸腾">
+              4.1 Latent heat &amp; curves · 4.2 Specific latent heat (fusion &amp; vaporization) · 4.3 Evaporation
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b1_ch5_gases.html" data-ch="b1ch5">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 5 课 (延展)" data-i18n-mode="inline">Book 1 · Ch 5 (Ext)</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="气体与分子运动论" data-i18n-mode="inline">Gases &amp; Kinetic Theory</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="5.1 波义耳、查理、压强与通用气体定律 · 5.2 理想气体与分子运动论">
+              5.1 Gas laws &amp; general gas equation · 5.2 Ideal gas &amp; kinetic theory
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="book4" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
         <span class="sec-num">4A</span>
-        <h2 class="sec-name" data-zh="电学篇（第 1–4 章）" data-i18n-mode="inline">Electricity (Chapters 1–4)</h2>
+        <h2 class="sec-name" data-zh="第四册 · 电学篇（第 1–4 章）" data-i18n-mode="inline">Book 4A · Electricity (Chapters 1–4)</h2>
       </div>
       <div class="hub-grid" style="margin-top:0;">
         <a class="hub-card" href="ch1_electrostatics.html" data-ch="ch1">
@@ -102,9 +178,9 @@
         </a>
       </div>
 
-      <div class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+      <div id="book4b" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
         <span class="sec-num">4B</span>
-        <h2 class="sec-name" data-zh="磁学与电磁感应篇（第 5–8 章）" data-i18n-mode="inline">Magnetism &amp; Electromagnetic Induction (Chapters 5–8)</h2>
+        <h2 class="sec-name" data-zh="第四册 · 磁学与电磁感应篇（第 5–8 章）" data-i18n-mode="inline">Book 4B · Magnetism &amp; Electromagnetic Induction (Chapters 5–8)</h2>
       </div>
       <div class="hub-grid" style="margin-top:0;">
         <a class="hub-card" href="ch5_magnetic_fields.html" data-ch="ch5">
@@ -175,7 +251,7 @@
       </div>
 
       <footer class="ws-footer">
-        <span data-zh="牛津 HKDSE 物理 · 第四册完整互动课堂工作纸 (Ch 1–8)" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 4 Complete Interactive Worksheets (Ch 1–8)</span>
+        <span data-zh="牛津 HKDSE 物理 · 第一册 + 第四册 1:1 互动课堂工作纸（共 13 章）" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 1 &amp; Book 4 1:1 Interactive Worksheets (13 Chapters)</span>
         <span data-zh="100% 离线可用 · 零外部依赖" data-i18n-mode="inline">100% Offline · Zero External Dependencies</span>
       </footer>
     </main>
