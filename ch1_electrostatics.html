@@ -36,8 +36,8 @@
     <article class="sheet">
       <header class="ws-masthead">
         <div>
-          <div class="ws-series">Physics at Work for HKDSE · Book 4 Lesson Worksheet</div>
-          <h1 class="ws-ch-title">Chapter 1 · Electrostatics</h1>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第四册课堂工作纸" data-i18n-mode="inline">Physics at Work for HKDSE · Book 4 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 1 章 · 静电学" data-i18n-mode="inline">Chapter 1 · Electrostatics</h1>
         </div>
         <div class="ws-student-meta">
           <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
@@ -47,30 +47,28 @@
       </header>
 
       <nav class="sec-nav no-print">
-        <a href="#s1-1">1.1 Electric charges</a>
-        <a href="#s1-2">1.2 Electrostatic force</a>
-        <a href="#s1-3">1.3 Electric field</a>
+        <a href="#s1-1" data-zh="1.1 电荷" data-i18n-mode="inline">1.1 Electric charges</a>
+        <a href="#s1-2" data-zh="1.2 静电力" data-i18n-mode="inline">1.2 Electrostatic force</a>
+        <a href="#s1-3" data-zh="1.3 电场" data-i18n-mode="inline">1.3 Electric field</a>
       </nav>
 
-      <!-- ============================================================ -->
-      <!-- SECTION 1.1 ELECTRIC CHARGES                                 -->
-      <!-- ============================================================ -->
+      <!-- SECTION 1.1 -->
       <section class="section-block" id="s1-1">
         <div class="sec-banner">
           <span class="sec-num">1.1</span>
-          <h2 class="sec-name">Electric charges</h2>
+          <h2 class="sec-name" data-zh="电荷" data-i18n-mode="inline">Electric charges</h2>
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title">Two kinds of charges</h3></div>
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="两种电荷" data-i18n-mode="inline">Two kinds of charges</h3></div>
           <ol class="ws-list">
-            <li>
+            <li data-zh="电荷分为两种：{{1a1}} (+) 电荷和 {{1a2}} (−) 电荷。">
               There are two kinds of charges:
               <span class="blank-wrap"><input class="blank" data-id="1a1" data-ans="positive" style="width:95px;" /><span class="teacher-ans">positive</span></span> (+)
               and
               <span class="blank-wrap"><input class="blank" data-id="1a2" data-ans="negative" style="width:95px;" /><span class="teacher-ans">negative</span></span> (−) charges.
             </li>
-            <li>
+            <li data-zh="电荷之间存在静电力：(a) 同种电荷互相 {{1a3}}；(b) 异种电荷互相 {{1a4}}。">
               There is an electrostatic force (or electric force) between charges:<br />
               (a) Like charges <span class="blank-wrap"><input class="blank" data-id="1a3" data-ans="repel" style="width:85px;" /><span class="teacher-ans">repel</span></span>. &nbsp;&nbsp;
               (b) Unlike charges <span class="blank-wrap"><input class="blank" data-id="1a4" data-ans="attract" style="width:85px;" /><span class="teacher-ans">attract</span></span>.
@@ -79,46 +77,43 @@
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title">Where do charges come from?</h3></div>
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="电荷从何而来？" data-i18n-mode="inline">Where do charges come from?</h3></div>
           <ol class="ws-list">
-            <li>
+            <li data-zh="物质由原子组成。原子中心有一个带正电的 {{1b1}}，周围有带负电的 {{1b2}} 绕核运动。">
               Matter is made up of atoms. In the centre of each atom, there is a positively charged
               <span class="blank-wrap"><input class="blank" data-id="1b1" data-ans="nucleus" style="width:95px;" /><span class="teacher-ans">nucleus</span></span>.
               Negatively charged
               <span class="blank-wrap"><input class="blank" data-id="1b2" data-ans="electrons" style="width:95px;" /><span class="teacher-ans">electrons</span></span>
               orbit around the nucleus.
             </li>
-            <li>An atom has no net charge and is said to be <span class="blank-wrap"><input class="blank" data-id="1b3" data-ans="neutral" style="width:95px;" /><span class="teacher-ans">neutral</span></span>.</li>
-            <li>Only <span class="blank-wrap"><input class="blank" data-id="1b4" data-ans="electrons" style="width:95px;" /><span class="teacher-ans">electrons</span></span> (not nuclei) are transferred between objects during charging.</li>
-            <li><strong>Law of conservation of charge:</strong> The net charge of an isolated system is <span class="blank-wrap"><input class="blank" data-id="1b5" data-ans="conserved|constant" style="width:105px;" /><span class="teacher-ans">conserved</span></span>.</li>
-            <li>SI unit of charge: <span class="blank-wrap"><input class="blank" data-id="1b6" data-ans="coulomb|coulombs" style="width:105px;" /><span class="teacher-ans">coulomb</span></span> (C).</li>
+            <li data-zh="原子整体不带净电荷，称为 {{1b3}}。">An atom has no net charge and is said to be <span class="blank-wrap"><input class="blank" data-id="1b3" data-ans="neutral" style="width:95px;" /><span class="teacher-ans">neutral</span></span>.</li>
+            <li data-zh="起电过程中物体之间只转移 {{1b4}}，原子核不会转移。">Only <span class="blank-wrap"><input class="blank" data-id="1b4" data-ans="electrons" style="width:95px;" /><span class="teacher-ans">electrons</span></span> (not nuclei) are transferred between objects during charging.</li>
+            <li data-zh="<strong>电荷守恒定律：</strong>孤立系统的总净电荷保持 {{1b5}}。"><strong>Law of conservation of charge:</strong> The net charge of an isolated system is <span class="blank-wrap"><input class="blank" data-id="1b5" data-ans="conserved|constant" style="width:105px;" /><span class="teacher-ans">conserved</span></span>.</li>
+            <li data-zh="电荷的国际单位 (SI unit)：{{1b6}} (C)。">SI unit of charge: <span class="blank-wrap"><input class="blank" data-id="1b6" data-ans="coulomb|coulombs" style="width:105px;" /><span class="teacher-ans">coulomb</span></span> (C).</li>
           </ol>
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title">Attraction of neutral objects</h3></div>
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="中性物体的吸引（静电感应）" data-i18n-mode="inline">Attraction of neutral objects</h3></div>
           <ol class="ws-list">
-            <li>Metal is an electrical <span class="blank-wrap"><input class="blank" data-id="1c1" data-ans="conductor" style="width:105px;" /><span class="teacher-ans">conductor</span></span>. It contains <span class="blank-wrap"><input class="blank" data-id="1c2" data-ans="free electrons" style="width:130px;" /><span class="teacher-ans">free electrons</span></span> that can move about freely.</li>
-            <li>Paper is an electrical <span class="blank-wrap"><input class="blank" data-id="1c3" data-ans="insulator" style="width:105px;" /><span class="teacher-ans">insulator</span></span>, in which electrons are tightly bound to nuclei.</li>
-            <li>
+            <li data-zh="金属是电的 {{1c1}}，内部含有可自由移动的 {{1c2}}。">Metal is an electrical <span class="blank-wrap"><input class="blank" data-id="1c1" data-ans="conductor" style="width:105px;" /><span class="teacher-ans">conductor</span></span>. It contains <span class="blank-wrap"><input class="blank" data-id="1c2" data-ans="free electrons" style="width:130px;" /><span class="teacher-ans">free electrons</span></span> that can move about freely.</li>
+            <li data-zh="纸张是电的 {{1c3}}，其中电子被原子核紧紧束缚，不能自由移动。">Paper is an electrical <span class="blank-wrap"><input class="blank" data-id="1c3" data-ans="insulator" style="width:105px;" /><span class="teacher-ans">insulator</span></span>, in which electrons are tightly bound to nuclei.</li>
+            <li data-zh="附近没有带电体时，导体内的自由电子 {{1c4}} 分布。当带正电棒靠近时，近端感应出负电荷，远端感应出正电荷。因近端距离更近，吸引力 {{1c5}} 于排斥力，整体表现为净吸引力。">
               Without any charged object nearby, free electrons in a conductor are <span class="blank-wrap"><input class="blank" data-id="1c4" data-ans="uniformly|evenly" style="width:105px;" /><span class="teacher-ans">uniformly</span></span> distributed. When a positively charged rod is brought near, the near end becomes negative and the far end becomes positive. Because the near end is closer, the attraction is <span class="blank-wrap"><input class="blank" data-id="1c5" data-ans="greater|stronger|larger" style="width:95px;" /><span class="teacher-ans">greater</span></span> than the repulsion, giving a net attractive force.
             </li>
-            <li>
+            <li data-zh="上述过程称为 {{1c6}}，两端出现的相反电荷称为 {{1c7}}。">
               This process is called <span class="blank-wrap"><input class="blank" data-id="1c6" data-ans="electrostatic induction|induction" style="width:185px;" /><span class="teacher-ans">electrostatic induction</span></span>. The opposite charges appearing at the two ends are called <span class="blank-wrap"><input class="blank" data-id="1c7" data-ans="induced charges" style="width:145px;" /><span class="teacher-ans">induced charges</span></span>.
             </li>
           </ol>
 
           <div class="diagram-card" style="margin:12px 0;">
             <svg viewBox="0 0 420 115" style="max-width:410px;">
-              <!-- Positively charged rod -->
               <rect x="20" y="38" width="95" height="34" rx="17" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
               <text x="67" y="60" text-anchor="middle" font-size="14" font-weight="800" fill="#dc2626">+ + + +</text>
               <text x="67" y="92" text-anchor="middle" font-size="12" fill="#475569">Charged rod</text>
-              <!-- Attraction arrow -->
               <line x1="125" y1="55" x2="178" y2="55" stroke="#15803d" stroke-width="2.4" />
               <polygon points="122,55 133,49 133,61" fill="#15803d" />
               <text x="152" y="45" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">Net attract</text>
-              <!-- Neutral conductor bar -->
               <rect x="188" y="34" width="200" height="42" rx="18" fill="#f1f5f9" stroke="#0f3d7a" stroke-width="2.2" />
               <text x="215" y="60" text-anchor="middle" font-size="16" font-weight="800" fill="#2563eb">− − −</text>
               <text x="360" y="60" text-anchor="middle" font-size="15" font-weight="800" fill="#dc2626">+ + +</text>
@@ -129,12 +124,12 @@
           <div class="quick-check">
             <div class="qc-header">
               <span class="qc-badge">⚡ Quick Check 1</span>
-              <button class="btn btn-sm no-print" data-toggle="c1-qc1-mod">👁️ Show Model Sketch</button>
+              <button class="btn btn-sm no-print" data-toggle="c1-qc1-mod" data-zh="👁️ 查看示范画法" data-i18n-mode="inline">👁️ Show Model Sketch</button>
             </div>
-            <div>A negatively charged metal sphere <strong>X</strong> is placed near a neutral metal sphere <strong>Y</strong>. (a) Explain whether there is an electrostatic force between them. (b) Sketch the charge distribution on X and Y.</div>
+            <div data-zh="将带负电金属球 <strong>X</strong> 放在中性金属球 <strong>Y</strong> 附近。(a) 解释两球间是否存在静电力。(b) 画出 X 与 Y 上的电荷分布。">A negatively charged metal sphere <strong>X</strong> is placed near a neutral metal sphere <strong>Y</strong>. (a) Explain whether there is an electrostatic force between them. (b) Sketch the charge distribution on X and Y.</div>
             <div class="qc-solution">
-              <div>(a) A <span class="blank-wrap"><input class="blank" data-id="1qc1_1" data-ans="positive" style="width:95px;" /><span class="teacher-ans">positive</span></span> charge is induced on the side of Y closer to X, while <span class="blank-wrap"><input class="blank" data-id="1qc1_2" data-ans="a negative charge is induced|negative charge is induced" style="width:210px;" /><span class="teacher-ans">a negative charge is induced</span></span> on the side of Y farther away from X. As a result, there is a net <span class="blank-wrap"><input class="blank" data-id="1qc1_3" data-ans="attractive" style="width:95px;" /><span class="teacher-ans">attractive</span></span> force acting between X and Y.</div>
-              <div style="margin-top:8px;"><strong>(b) Sketch pad:</strong></div>
+              <div data-zh="(a) Y 靠近 X 的一侧感应出 {{1qc1_1}} 电荷，远离 X 的一侧 {{1qc1_2}}。因此 X 与 Y 之间存在净 {{1qc1_3}}。">(a) A <span class="blank-wrap"><input class="blank" data-id="1qc1_1" data-ans="positive" style="width:95px;" /><span class="teacher-ans">positive</span></span> charge is induced on the side of Y closer to X, while <span class="blank-wrap"><input class="blank" data-id="1qc1_2" data-ans="a negative charge is induced|negative charge is induced" style="width:210px;" /><span class="teacher-ans">a negative charge is induced</span></span> on the side of Y farther away from X. As a result, there is a net <span class="blank-wrap"><input class="blank" data-id="1qc1_3" data-ans="attractive" style="width:95px;" /><span class="teacher-ans">attractive</span></span> force acting between X and Y.</div>
+              <div style="margin-top:8px;" data-zh="<strong>(b) 手绘画板：</strong>"><strong>(b) Sketch pad:</strong></div>
               <div class="canvas-shell">
                 <div class="canvas-bar no-print">
                   <div class="pen-group">
@@ -147,7 +142,7 @@
                 </div>
                 <canvas class="draw-pad" width="760" height="150"></canvas>
               </div>
-              <div id="c1-qc1-mod" class="model-sol teacher-reveal hidden">
+              <div id="c1-qc1-mod" class="model-sol teacher-reveal hidden" data-zh="示范答案 (b)：球 X 表面画负号 (−)；球 Y 靠近 X 的左侧画正号 (+)，远离 X 的右侧画等量负号 (−)。">
                 Model (b): Sphere X has negative (−) signs concentrated slightly towards Y (or around its surface); Sphere Y has equal numbers of (+) on its left side (facing X) and (−) on its right side (away from X).
               </div>
             </div>
@@ -155,63 +150,63 @@
 
           <div class="quick-check">
             <div class="qc-header"><span class="qc-badge">⚡ Quick Check 2</span></div>
-            <div>Objects X and Y carry opposite charges. When X is brought near object P, they attract each other. When Y is brought near P, state whether each outcome is <em>Possible</em> or <em>Impossible</em>:</div>
-            <div class="qc-solution" style="display:flex; flex-wrap:wrap; gap:14px;">
-              <div>(a) Y and P attract: <span class="blank-wrap"><select class="blank-select" data-id="1qc2a" data-ans="Possible"><option value="">--</option><option>Possible</option><option>Impossible</option></select><span class="teacher-ans">Possible</span></span></div>
-              <div>(b) Y and P repel: <span class="blank-wrap"><select class="blank-select" data-id="1qc2b" data-ans="Possible"><option value="">--</option><option>Possible</option><option>Impossible</option></select><span class="teacher-ans">Possible</span></span></div>
-              <div>(c) No interaction: <span class="blank-wrap"><select class="blank-select" data-id="1qc2c" data-ans="Impossible"><option value="">--</option><option>Possible</option><option>Impossible</option></select><span class="teacher-ans">Impossible</span></span></div>
+            <div data-zh="物体 X 与 Y 带相反电荷。将 X 靠近物体 P 时互相吸引。将 Y 靠近 P 时，判断下列情形是否可能（Possible / Impossible）：">Objects X and Y carry opposite charges. When X is brought near object P, they attract each other. When Y is brought near P, state whether each outcome is <em>Possible</em> or <em>Impossible</em>:</div>
+            <div class="qc-solution">
+              <div data-zh="(a) Y 与 P 相吸：{{1qc2a}} &nbsp;&nbsp; (b) Y 与 P 相斥：{{1qc2b}} &nbsp;&nbsp; (c) 无相互作用：{{1qc2c}}">
+                (a) Y and P attract: <span class="blank-wrap"><select class="blank-select" data-id="1qc2a" data-ans="Possible"><option value="">--</option><option>Possible</option><option>Impossible</option></select><span class="teacher-ans">Possible</span></span> &nbsp;&nbsp;
+                (b) Y and P repel: <span class="blank-wrap"><select class="blank-select" data-id="1qc2b" data-ans="Possible"><option value="">--</option><option>Possible</option><option>Impossible</option></select><span class="teacher-ans">Possible</span></span> &nbsp;&nbsp;
+                (c) No interaction: <span class="blank-wrap"><select class="blank-select" data-id="1qc2c" data-ans="Impossible"><option value="">--</option><option>Possible</option><option>Impossible</option></select><span class="teacher-ans">Impossible</span></span>
+              </div>
             </div>
           </div>
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title">Charging and discharging</h3></div>
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="起电与放电" data-i18n-mode="inline">Charging and discharging</h3></div>
           <ol class="ws-list">
-            <li><span class="blank-wrap"><input class="blank" data-id="1d1" data-ans="Charging" style="width:95px;" /><span class="teacher-ans">Charging</span></span> is the process by which a neutral object becomes electrically charged. <span class="blank-wrap"><input class="blank" data-id="1d2" data-ans="Discharging" style="width:105px;" /><span class="teacher-ans">Discharging</span></span> is the reverse process.</li>
-            <li><strong>Charging by friction</strong> (applies to <span class="blank-wrap"><input class="blank" data-id="1d3" data-ans="insulators" style="width:95px;" /><span class="teacher-ans">insulators</span></span> and insulated conductors): <span class="blank-wrap"><input class="blank" data-id="1d4" data-ans="electrons" style="width:95px;" /><span class="teacher-ans">electrons</span></span> are transferred between rubbed materials.</li>
-            <li><strong>Charging by sharing</strong> (works on <span class="blank-wrap"><input class="blank" data-id="1d5" data-ans="conductors" style="width:100px;" /><span class="teacher-ans">conductors</span></span> only): <span class="blank-wrap"><input class="blank" data-id="1d6" data-ans="Total charge" style="width:110px;" /><span class="teacher-ans">Total charge</span></span> is conserved; like charges <span class="blank-wrap"><input class="blank" data-id="1d7" data-ans="repel" style="width:80px;" /><span class="teacher-ans">repel</span></span>; a larger sphere shares <span class="blank-wrap"><input class="blank" data-id="1d8" data-ans="more" style="width:75px;" /><span class="teacher-ans">more</span></span> charge than a smaller one.</li>
+            <li data-zh="{{1d1}} 是使中性物体带电的过程；{{1d2}} 是相反过程。"><span class="blank-wrap"><input class="blank" data-id="1d1" data-ans="Charging" style="width:95px;" /><span class="teacher-ans">Charging</span></span> is the process by which a neutral object becomes electrically charged. <span class="blank-wrap"><input class="blank" data-id="1d2" data-ans="Discharging" style="width:105px;" /><span class="teacher-ans">Discharging</span></span> is the reverse process.</li>
+            <li data-zh="<strong>摩擦起电</strong>（适用于 {{1d3}} 及绝缘导体）：不同材料相互摩擦时，{{1d4}} 在物体间转移。"><strong>Charging by friction</strong> (applies to <span class="blank-wrap"><input class="blank" data-id="1d3" data-ans="insulators" style="width:95px;" /><span class="teacher-ans">insulators</span></span> and insulated conductors): <span class="blank-wrap"><input class="blank" data-id="1d4" data-ans="electrons" style="width:95px;" /><span class="teacher-ans">electrons</span></span> are transferred between rubbed materials.</li>
+            <li data-zh="<strong>接触分电</strong>（仅适用于 {{1d5}}）：导体上的 {{1d6}} 守恒；因同种电荷互相 {{1d7}}，较大金属球分得 {{1d8}} 电荷。"><strong>Charging by sharing</strong> (works on <span class="blank-wrap"><input class="blank" data-id="1d5" data-ans="conductors" style="width:100px;" /><span class="teacher-ans">conductors</span></span> only): <span class="blank-wrap"><input class="blank" data-id="1d6" data-ans="Total charge" style="width:110px;" /><span class="teacher-ans">Total charge</span></span> is conserved; like charges <span class="blank-wrap"><input class="blank" data-id="1d7" data-ans="repel" style="width:80px;" /><span class="teacher-ans">repel</span></span>; a larger sphere shares <span class="blank-wrap"><input class="blank" data-id="1d8" data-ans="more" style="width:75px;" /><span class="teacher-ans">more</span></span> charge than a smaller one.</li>
           </ol>
 
           <div class="quick-check">
             <div class="qc-header"><span class="qc-badge">⚡ Quick Check 3</span></div>
-            <div>Two identical metal spheres X and Y carry charges of <strong>+4Q</strong> and <strong>−6Q</strong> respectively. They touch momentarily and are then separated.</div>
+            <div data-zh="两个完全相同的金属球 X 和 Y 分别带电 <strong>+4Q</strong> 和 <strong>−6Q</strong>，接触片刻后分开。">Two identical metal spheres X and Y carry charges of <strong>+4Q</strong> and <strong>−6Q</strong> respectively. They touch momentarily and are then separated.</div>
             <div class="qc-solution">
-              <div>(a) Final charge on X = charge on Y = <span class="frac"><span class="num">+4Q + (−6Q)</span><span class="den">2</span></span> = <span class="blank-wrap"><input class="blank" data-id="1qc3a" data-ans="-Q|-1Q" style="width:70px;" /><span class="teacher-ans">−Q</span></span></div>
-              <div style="margin-top:6px;">(b) If X were larger than Y, X would share a <span class="blank-wrap"><input class="blank" data-id="1qc3b1" data-ans="larger|greater" style="width:85px;" /><span class="teacher-ans">larger</span></span> amount of charge while Y would share a <span class="blank-wrap"><input class="blank" data-id="1qc3b2" data-ans="smaller|lesser" style="width:85px;" /><span class="teacher-ans">smaller</span></span> amount of charge.</div>
+              <div data-zh="(a) X 与 Y 最终电荷 = (+4Q − 6Q) / 2 = {{1qc3a}}">(a) Final charge on X = charge on Y = <span class="frac"><span class="num">+4Q + (−6Q)</span><span class="den">2</span></span> = <span class="blank-wrap"><input class="blank" data-id="1qc3a" data-ans="-Q|-1Q" style="width:70px;" /><span class="teacher-ans">−Q</span></span></div>
+              <div style="margin-top:6px;" data-zh="(b) 若 X 比 Y 大，X 分得 {{1qc3b1}} 电荷，而 Y 分得 {{1qc3b2}} 电荷。">(b) If X were larger than Y, X would share a <span class="blank-wrap"><input class="blank" data-id="1qc3b1" data-ans="larger|greater" style="width:85px;" /><span class="teacher-ans">larger</span></span> amount of charge while Y would share a <span class="blank-wrap"><input class="blank" data-id="1qc3b2" data-ans="smaller|lesser" style="width:85px;" /><span class="teacher-ans">smaller</span></span> amount of charge.</div>
             </div>
           </div>
 
           <ol class="ws-list" start="4">
-            <li><strong>Discharging by earthing:</strong> Earthing connects a conductor to the <span class="blank-wrap"><input class="blank" data-id="1d9" data-ans="Earth|ground" style="width:80px;" /><span class="teacher-ans">Earth</span></span> so the conductor becomes <span class="blank-wrap"><input class="blank" data-id="1d10" data-ans="discharged|neutral" style="width:105px;" /><span class="teacher-ans">discharged</span></span>.</li>
-            <li><strong>Charging by induction</strong> (works on <span class="blank-wrap"><input class="blank" data-id="1d11" data-ans="conductors" style="width:100px;" /><span class="teacher-ans">conductors</span></span> only): hold a <span class="blank-wrap"><input class="blank" data-id="1d12" data-ans="charged" style="width:85px;" /><span class="teacher-ans">charged</span></span> rod near the sphere, <span class="blank-wrap"><input class="blank" data-id="1d13" data-ans="Earth|earth" style="width:75px;" /><span class="teacher-ans">Earth</span></span> the sphere momentarily while holding the rod in place, then remove the rod.</li>
+            <li data-zh="<strong>接地放电：</strong>将导体与 {{1d9}} 连接，导体上的电荷导入大地而变为 {{1d10}}。"><strong>Discharging by earthing:</strong> Earthing connects a conductor to the <span class="blank-wrap"><input class="blank" data-id="1d9" data-ans="Earth|ground" style="width:80px;" /><span class="teacher-ans">Earth</span></span> so the conductor becomes <span class="blank-wrap"><input class="blank" data-id="1d10" data-ans="discharged|neutral" style="width:105px;" /><span class="teacher-ans">discharged</span></span>.</li>
+            <li data-zh="<strong>感应起电</strong>（仅适用于 {{1d11}}）：将 {{1d12}} 棒靠近金属球，保持棒不动并短暂 {{1d13}} 金属球，最后移走棒。"><strong>Charging by induction</strong> (works on <span class="blank-wrap"><input class="blank" data-id="1d11" data-ans="conductors" style="width:100px;" /><span class="teacher-ans">conductors</span></span> only): hold a <span class="blank-wrap"><input class="blank" data-id="1d12" data-ans="charged" style="width:85px;" /><span class="teacher-ans">charged</span></span> rod near the sphere, <span class="blank-wrap"><input class="blank" data-id="1d13" data-ans="Earth|earth" style="width:75px;" /><span class="teacher-ans">Earth</span></span> the sphere momentarily while holding the rod in place, then remove the rod.</li>
           </ol>
 
           <div class="quick-check">
             <div class="qc-header"><span class="qc-badge">⚡ Quick Check 4 &amp; 5</span></div>
-            <div><strong>QC 4:</strong> Two uncharged metal spheres X and Y are in contact. Hold a negatively charged rod near X, earth X momentarily while keeping the rod in place, then remove the rod. X carries a net <span class="blank-wrap"><input class="blank" data-id="1qc4a" data-ans="positive" style="width:90px;" /><span class="teacher-ans">positive</span></span> charge and Y carries a net <span class="blank-wrap"><input class="blank" data-id="1qc4b" data-ans="positive" style="width:90px;" /><span class="teacher-ans">positive</span></span> charge.</div>
-            <div style="margin-top:8px;"><strong>QC 5:</strong> Spheres A (+3Q) and B (−5Q). To make B positively charged using steps (a) touch A &amp; B, (b) separate A &amp; B, (f) earth B momentarily, the sequence is: <span class="blank-wrap"><input class="blank" data-id="1qc5" data-ans="(f) -> (a)|f -> a|(f) -> (a) -> (b)|f -> a -> b|f, a|f, a, b" style="width:140px;" placeholder="e.g. f -> a" /><span class="teacher-ans">(f) → (a) [→ (b)]</span></span></div>
+            <div data-zh="<strong>QC 4：</strong>两不带电金属球 X、Y 相接触；将带负电棒靠近 X，保持棒不动并短暂接地 X，随后移走棒。最终 X 带净 {{1qc4a}} 电荷，Y 带净 {{1qc4b}} 电荷。"><strong>QC 4:</strong> Two uncharged metal spheres X and Y are in contact. Hold a negatively charged rod near X, earth X momentarily while keeping the rod in place, then remove the rod. X carries a net <span class="blank-wrap"><input class="blank" data-id="1qc4a" data-ans="positive" style="width:90px;" /><span class="teacher-ans">positive</span></span> charge and Y carries a net <span class="blank-wrap"><input class="blank" data-id="1qc4b" data-ans="positive" style="width:90px;" /><span class="teacher-ans">positive</span></span> charge.</div>
+            <div style="margin-top:8px;" data-zh="<strong>QC 5：</strong>球 A (+3Q) 与球 B (−5Q)。要使 B 带正电，从 (a) 接触 A 与 B、(b) 分开 A 与 B、(f) 短暂接地 B 中选择正确顺序：{{1qc5}}"><strong>QC 5:</strong> Spheres A (+3Q) and B (−5Q). To make B positively charged using steps (a) touch A &amp; B, (b) separate A &amp; B, (f) earth B momentarily, the sequence is: <span class="blank-wrap"><input class="blank" data-id="1qc5" data-ans="(f) -> (a)|f -> a|(f) -> (a) -> (b)|f -> a -> b|f, a|f, a, b" style="width:140px;" placeholder="e.g. f -> a" /><span class="teacher-ans">(f) → (a) [→ (b)]</span></span></div>
           </div>
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">E</span><h3 class="part-title">Gold leaf electroscope</h3></div>
-          <p style="margin:0;">The <span class="blank-wrap"><input class="blank" data-id="1e1" data-ans="more" style="width:75px;" /><span class="teacher-ans">more</span></span> charge an object carries, the <span class="blank-wrap"><input class="blank" data-id="1e2" data-ans="higher" style="width:80px;" /><span class="teacher-ans">higher</span></span> the gold leaf rises.</p>
+          <div class="part-head"><span class="part-badge">E</span><h3 class="part-title" data-zh="金箔验电器" data-i18n-mode="inline">Gold leaf electroscope</h3></div>
+          <p style="margin:0;" data-zh="物体所带电荷 {{1e1}}，金箔张开得 {{1e2}}。">The <span class="blank-wrap"><input class="blank" data-id="1e1" data-ans="more" style="width:75px;" /><span class="teacher-ans">more</span></span> charge an object carries, the <span class="blank-wrap"><input class="blank" data-id="1e2" data-ans="higher" style="width:80px;" /><span class="teacher-ans">higher</span></span> the gold leaf rises.</p>
         </div>
       </section>
 
-      <!-- ============================================================ -->
-      <!-- SECTION 1.2 ELECTROSTATIC FORCE                              -->
-      <!-- ============================================================ -->
+      <!-- SECTION 1.2 -->
       <section class="section-block" id="s1-2">
         <div class="sec-banner">
           <span class="sec-num">1.2</span>
-          <h2 class="sec-name">Electrostatic force (Coulomb’s Law)</h2>
+          <h2 class="sec-name" data-zh="静电力（库仑定律）" data-i18n-mode="inline">Electrostatic force (Coulomb’s Law)</h2>
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title">Coulomb’s law</h3></div>
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="库仑定律" data-i18n-mode="inline">Coulomb’s law</h3></div>
           <ol class="ws-list">
-            <li>
+            <li data-zh="相距 <em>r</em> 的两个点电荷 <em>Q</em><sub>1</sub>、<em>Q</em><sub>2</sub> 之间的 {{12a1}} <em>F</em> 大小为 <em>F = Q₁Q₂ / (4πε₀r²) = kQ₁Q₂ / r²</em>，其中 ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻² 称为 {{12a2}}。">
               For two point charges <span class="math-var">Q</span><sub>1</sub> and <span class="math-var">Q</span><sub>2</sub> separated by distance <span class="math-var">r</span>, the magnitude of the <span class="blank-wrap"><input class="blank" data-id="12a1" data-ans="electrostatic force|electric force" style="width:145px;" /><span class="teacher-ans">electrostatic force</span></span> <span class="math-var">F</span> is:
               <div>
                 <div class="math-box">
@@ -223,29 +218,29 @@
               </div>
               where &varepsilon;<sub>0</sub> = 8.85 × 10<sup>−12</sup> C<sup>2</sup> N<sup>−1</sup> m<sup>−2</sup> is the <span class="blank-wrap"><input class="blank" data-id="12a2" data-ans="permittivity of free space" style="width:190px;" /><span class="teacher-ans">permittivity of free space</span></span>.
             </li>
-            <li>The constant <span class="math-var">k</span> = 1/(4&pi;&varepsilon;<sub>0</sub>) &approx; 8.99 × 10<sup>9</sup> N m<sup>2</sup> C<sup>−2</sup> is called <span class="blank-wrap"><input class="blank" data-id="12a3" data-ans="Coulomb's constant|Coulomb’s constant" style="width:155px;" /><span class="teacher-ans">Coulomb’s constant</span></span>.</li>
+            <li data-zh="常数 <em>k</em> = 1/(4πε₀) ≈ 8.99 × 10⁹ N m² C⁻² 称为 {{12a3}}。">The constant <span class="math-var">k</span> = 1/(4&pi;&varepsilon;<sub>0</sub>) &approx; 8.99 × 10<sup>9</sup> N m<sup>2</sup> C<sup>−2</sup> is called <span class="blank-wrap"><input class="blank" data-id="12a3" data-ans="Coulomb's constant|Coulomb’s constant" style="width:155px;" /><span class="teacher-ans">Coulomb’s constant</span></span>.</li>
           </ol>
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title">Properties of electrostatic force</h3></div>
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="静电力的性质" data-i18n-mode="inline">Properties of electrostatic force</h3></div>
           <ol class="ws-list">
-            <li>Electrostatic force is a <span class="blank-wrap"><input class="blank" data-id="12b1" data-ans="vector" style="width:85px;" /><span class="teacher-ans">vector</span></span> quantity.</li>
-            <li>It is <span class="blank-wrap"><input class="blank" data-id="12b2" data-ans="repulsive" style="width:90px;" /><span class="teacher-ans">repulsive</span></span> for like charges and <span class="blank-wrap"><input class="blank" data-id="12b3" data-ans="attractive" style="width:90px;" /><span class="teacher-ans">attractive</span></span> for unlike charges.</li>
-            <li>It obeys Newton’s <span class="blank-wrap"><input class="blank" data-id="12b4" data-ans="third|3rd" style="width:75px;" /><span class="teacher-ans">third</span></span> law: forces form an <span class="blank-wrap"><input class="blank" data-id="12b5" data-ans="action-and-reaction|action and reaction" style="width:165px;" /><span class="teacher-ans">action-and-reaction</span></span> pair (equal in magnitude, opposite in direction).</li>
+            <li data-zh="静电力是 {{12b1}} 量（兼具大小与方向）。">Electrostatic force is a <span class="blank-wrap"><input class="blank" data-id="12b1" data-ans="vector" style="width:85px;" /><span class="teacher-ans">vector</span></span> quantity.</li>
+            <li data-zh="同号电荷间为 {{12b2}}，异号电荷间为 {{12b3}}。">It is <span class="blank-wrap"><input class="blank" data-id="12b2" data-ans="repulsive" style="width:90px;" /><span class="teacher-ans">repulsive</span></span> for like charges and <span class="blank-wrap"><input class="blank" data-id="12b3" data-ans="attractive" style="width:90px;" /><span class="teacher-ans">attractive</span></span> for unlike charges.</li>
+            <li data-zh="静电力遵守牛顿 {{12b4}} 定律，构成一对 {{12b5}}（大小相等、方向相反）。">It obeys Newton’s <span class="blank-wrap"><input class="blank" data-id="12b4" data-ans="third|3rd" style="width:75px;" /><span class="teacher-ans">third</span></span> law: forces form an <span class="blank-wrap"><input class="blank" data-id="12b5" data-ans="action-and-reaction|action and reaction" style="width:165px;" /><span class="teacher-ans">action-and-reaction</span></span> pair (equal in magnitude, opposite in direction).</li>
           </ol>
 
           <div class="quick-check">
             <div class="qc-header">
               <span class="qc-badge">⚡ Quick Check 6</span>
-              <button class="btn btn-sm no-print" data-toggle="c1-qc6-sol">👁️ Show Model Steps</button>
+              <button class="btn btn-sm no-print" data-toggle="c1-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
             </div>
-            <div>Point charges A (−4 &mu;C), B (+2 &mu;C) and C (+3 &mu;C) lie on a straight line: A is 0.6 cm left of B, and B is 0.8 cm left of C. Find the magnitude of the resultant electrostatic force acting on C.</div>
+            <div data-zh="点电荷 A (−4 μC)、B (+2 μC)、C (+3 μC) 排成一直线：A 在 B 左侧 0.6 cm，B 在 C 左侧 0.8 cm。求作用于 C 的静电力合力大小。">Point charges A (−4 &mu;C), B (+2 &mu;C) and C (+3 &mu;C) lie on a straight line: A is 0.6 cm left of B, and B is 0.8 cm left of C. Find the magnitude of the resultant electrostatic force acting on C.</div>
             <div class="qc-solution">
-              <div><span class="math-var">F</span><sub>CA</sub> = <span class="blank-wrap"><input class="blank" data-id="1qc6_1" data-ans="551|551 N|550|550 N" style="width:80px;" /><span class="teacher-ans">551</span></span> N (towards <span class="blank-wrap"><input class="blank" data-id="1qc6_2" data-ans="left" style="width:70px;" /><span class="teacher-ans">left</span></span>)</div>
-              <div style="margin-top:5px;"><span class="math-var">F</span><sub>CB</sub> = <span class="blank-wrap"><input class="blank" data-id="1qc6_3" data-ans="843|843 N" style="width:80px;" /><span class="teacher-ans">843</span></span> N (towards <span class="blank-wrap"><input class="blank" data-id="1qc6_4" data-ans="right" style="width:70px;" /><span class="teacher-ans">right</span></span>)</div>
-              <div style="margin-top:5px;">Magnitude of resultant force = <span class="blank-wrap"><input class="blank" data-id="1qc6_5" data-ans="292|292 N" style="width:85px;" /><span class="teacher-ans">292</span></span> N</div>
-              <div id="c1-qc6-sol" class="model-sol teacher-reveal hidden">
+              <div data-zh="<em>F</em><sub>CA</sub> = {{1qc6_1}} N（向 {{1qc6_2}}）"><span class="math-var">F</span><sub>CA</sub> = <span class="blank-wrap"><input class="blank" data-id="1qc6_1" data-ans="551|551 N|550|550 N" style="width:80px;" /><span class="teacher-ans">551</span></span> N (towards <span class="blank-wrap"><input class="blank" data-id="1qc6_2" data-ans="left" style="width:70px;" /><span class="teacher-ans">left</span></span>)</div>
+              <div style="margin-top:5px;" data-zh="<em>F</em><sub>CB</sub> = {{1qc6_3}} N（向 {{1qc6_4}}）"><span class="math-var">F</span><sub>CB</sub> = <span class="blank-wrap"><input class="blank" data-id="1qc6_3" data-ans="843|843 N" style="width:80px;" /><span class="teacher-ans">843</span></span> N (towards <span class="blank-wrap"><input class="blank" data-id="1qc6_4" data-ans="right" style="width:70px;" /><span class="teacher-ans">right</span></span>)</div>
+              <div style="margin-top:5px;" data-zh="合力大小 = {{1qc6_5}} N">Magnitude of resultant force = <span class="blank-wrap"><input class="blank" data-id="1qc6_5" data-ans="292|292 N" style="width:85px;" /><span class="teacher-ans">292</span></span> N</div>
+              <div id="c1-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：F_CA = (8.99×10⁹)(4×10⁻⁶)(3×10⁻⁶)/(0.014)² = 551 N（向左）；F_CB = (8.99×10⁹)(2×10⁻⁶)(3×10⁻⁶)/(0.008)² = 843 N（向右）；合力 = 843 − 551 = 292 N（向右）。">
                 F_CA = (8.99×10⁹)(4×10⁻⁶)(3×10⁻⁶) / (0.014)² = 551 N (left); F_CB = (8.99×10⁹)(2×10⁻⁶)(3×10⁻⁶) / (0.008)² = 843 N (right); Resultant = 843 − 551 = 292 N (right).
               </div>
             </div>
@@ -254,30 +249,28 @@
           <div class="quick-check">
             <div class="qc-header">
               <span class="qc-badge">⚡ Quick Check 7 &amp; 8</span>
-              <button class="btn btn-sm no-print" data-toggle="c1-qc8-sol">👁️ Show QC 8 Derivation</button>
+              <button class="btn btn-sm no-print" data-toggle="c1-qc8-sol" data-zh="👁️ 查看 QC 8 推导" data-i18n-mode="inline">👁️ Show QC 8 Derivation</button>
             </div>
-            <div><strong>QC 7:</strong> On an <em>F</em> vs 1/<em>r</em><sup>2</sup> graph, the slope doubles when charges change from (Q₁, Q₂). Which options double the slope? (a) 2Q₁ &amp; Q₂, (b) 2Q₁ &amp; Q₂/2, (c) Q₁ &amp; 2Q₂ → <span class="blank-wrap"><input class="blank" data-id="1qc7" data-ans="(a) and (c)|a and c|a, c|(a), (c)" style="width:110px;" /><span class="teacher-ans">(a) and (c)</span></span></div>
-            <div style="margin-top:8px;"><strong>QC 8:</strong> P (+), X (−q), Y, and Z (−q) sit at the vertices of a square (Y is diagonally opposite P). P is in equilibrium. Since the force between Y and P must be <span class="blank-wrap"><input class="blank" data-id="1qc8_1" data-ans="repulsive" style="width:90px;" /><span class="teacher-ans">repulsive</span></span>, Y carries a <span class="blank-wrap"><input class="blank" data-id="1qc8_2" data-ans="positive" style="width:85px;" /><span class="teacher-ans">positive</span></span> charge. Its magnitude is <em>Q</em><sub>Y</sub> = <span class="blank-wrap"><input class="blank" data-id="1qc8_3" data-ans="2√2 q|2sqrt(2)q|2.83q|2.83 q" style="width:95px;" placeholder="in terms of q" /><span class="teacher-ans">2√2 q</span></span>.</div>
-            <div id="c1-qc8-sol" class="model-sol teacher-reveal hidden">
+            <div data-zh="<strong>QC 7：</strong>在 <em>F</em> 对 1/<em>r</em>² 图像中，若斜率加倍，以下哪些电荷组合符合？(a) 2Q₁ 与 Q₂，(b) 2Q₁ 与 Q₂/2，(c) Q₁ 与 2Q₂ → {{1qc7}}"><strong>QC 7:</strong> On an <em>F</em> vs 1/<em>r</em><sup>2</sup> graph, the slope doubles when charges change from (Q₁, Q₂). Which options double the slope? (a) 2Q₁ &amp; Q₂, (b) 2Q₁ &amp; Q₂/2, (c) Q₁ &amp; 2Q₂ → <span class="blank-wrap"><input class="blank" data-id="1qc7" data-ans="(a) and (c)|a and c|a, c|(a), (c)" style="width:110px;" /><span class="teacher-ans">(a) and (c)</span></span></div>
+            <div style="margin-top:8px;" data-zh="<strong>QC 8：</strong>正方形四个顶点依次放 P (+)、X (−q)、Y、Z (−q)（Y 与 P 对角），P 处于平衡。因 Y 与 P 之间必须为 {{1qc8_1}}，故 Y 带 {{1qc8_2}} 电荷，电量 <em>Q</em><sub>Y</sub> = {{1qc8_3}}。"><strong>QC 8:</strong> P (+), X (−q), Y, and Z (−q) sit at the vertices of a square (Y is diagonally opposite P). P is in equilibrium. Since the force between Y and P must be <span class="blank-wrap"><input class="blank" data-id="1qc8_1" data-ans="repulsive" style="width:90px;" /><span class="teacher-ans">repulsive</span></span>, Y carries a <span class="blank-wrap"><input class="blank" data-id="1qc8_2" data-ans="positive" style="width:85px;" /><span class="teacher-ans">positive</span></span> charge. Its magnitude is <em>Q</em><sub>Y</sub> = <span class="blank-wrap"><input class="blank" data-id="1qc8_3" data-ans="2√2 q|2sqrt(2)q|2.83q|2.83 q" style="width:95px;" placeholder="in terms of q" /><span class="teacher-ans">2√2 q</span></span>.</div>
+            <div id="c1-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="推导：F_PX = F_PZ = kQ_Pq/l²（相互垂直）⇒ 合力 = √2 kQ_Pq/l²；距离 PY = √2 l ⇒ kQ_PQ_Y/(2l²) = √2 kQ_Pq/l² ⇒ Q_Y = +2√2 q。">
               F_PX = F_PZ = k Q_P q / l² (perpendicular) ⇒ resultant of X &amp; Z = √2 (k Q_P q / l²). Distance PY = √2 l ⇒ k Q_P Q_Y / (2l²) = √2 k Q_P q / l² ⇒ Q_Y = +2√2 q.
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ============================================================ -->
-      <!-- SECTION 1.3 ELECTRIC FIELD                                   -->
-      <!-- ============================================================ -->
+      <!-- SECTION 1.3 -->
       <section class="section-block" id="s1-3">
         <div class="sec-banner">
           <span class="sec-num">1.3</span>
-          <h2 class="sec-name">Electric field</h2>
+          <h2 class="sec-name" data-zh="电场" data-i18n-mode="inline">Electric field</h2>
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title">Electric field strength</h3></div>
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="电场强度" data-i18n-mode="inline">Electric field strength</h3></div>
           <ol class="ws-list">
-            <li>
+            <li data-zh="某点的电场强度 <em>E</em> 定义为单位电荷所受的 {{13a1}}：<em>E = F/q</em>；点电荷：<em>E = Q/(4πε₀r²)</em>；平行板间：<em>E = V/d</em>。">
               Electric field strength <span class="math-var">E</span> at a point is the <span class="blank-wrap"><input class="blank" data-id="13a1" data-ans="electric force|electrostatic force" style="width:130px;" /><span class="teacher-ans">electric force</span></span> per unit charge:
               <div>
                 <div class="math-box">
@@ -287,26 +280,26 @@
                 </div>
               </div>
             </li>
-            <li><span class="math-var">E</span> is a <span class="blank-wrap"><input class="blank" data-id="13a2" data-ans="vector" style="width:80px;" /><span class="teacher-ans">vector</span></span> pointing in the same direction as the force on a <span class="blank-wrap"><input class="blank" data-id="13a3" data-ans="positive" style="width:85px;" /><span class="teacher-ans">positive</span></span> test charge. Unit: <span class="blank-wrap"><input class="blank" data-id="13a4" data-ans="N C-1|N/C|V m-1|V/m" style="width:80px;" /><span class="teacher-ans">N C⁻¹</span></span>.</li>
-            <li><span class="math-var">E</span> depends on the <span class="blank-wrap"><input class="blank" data-id="13a5" data-ans="source" style="width:80px;" /><span class="teacher-ans">source</span></span> charge, not the test charge. On a negative charge −<em>q</em>, <em>F</em> is <span class="blank-wrap"><input class="blank" data-id="13a6" data-ans="opposite" style="width:90px;" /><span class="teacher-ans">opposite</span></span> to <em>E</em>.</li>
-            <li>For multiple charges, the resultant <em>E</em> is the <span class="blank-wrap"><input class="blank" data-id="13a7" data-ans="vector sum" style="width:105px;" /><span class="teacher-ans">vector sum</span></span> of individual field strengths.</li>
-            <li>Between parallel oppositely charged plates, the electric field is <span class="blank-wrap"><input class="blank" data-id="13a8" data-ans="uniform" style="width:90px;" /><span class="teacher-ans">uniform</span></span> and points perpendicularly towards the <span class="blank-wrap"><input class="blank" data-id="13a9" data-ans="negative" style="width:90px;" /><span class="teacher-ans">negative</span></span> plate.</li>
+            <li data-zh="<em>E</em> 是 {{13a2}} 量，方向与 {{13a3}} 试探电荷所受电力方向相同；单位：{{13a4}}。"><span class="math-var">E</span> is a <span class="blank-wrap"><input class="blank" data-id="13a2" data-ans="vector" style="width:80px;" /><span class="teacher-ans">vector</span></span> pointing in the same direction as the force on a <span class="blank-wrap"><input class="blank" data-id="13a3" data-ans="positive" style="width:85px;" /><span class="teacher-ans">positive</span></span> test charge. Unit: <span class="blank-wrap"><input class="blank" data-id="13a4" data-ans="N C-1|N/C|V m-1|V/m" style="width:80px;" /><span class="teacher-ans">N C⁻¹</span></span>.</li>
+            <li data-zh="<em>E</em> 仅取决于产生电场的 {{13a5}} 电荷，与试探电荷无关。负电荷 −<em>q</em> 所受电力 <em>F</em> 与 <em>E</em> 方向 {{13a6}}。"><span class="math-var">E</span> depends on the <span class="blank-wrap"><input class="blank" data-id="13a5" data-ans="source" style="width:80px;" /><span class="teacher-ans">source</span></span> charge, not the test charge. On a negative charge −<em>q</em>, <em>F</em> is <span class="blank-wrap"><input class="blank" data-id="13a6" data-ans="opposite" style="width:90px;" /><span class="teacher-ans">opposite</span></span> to <em>E</em>.</li>
+            <li data-zh="多个电荷产生的合场强等于各单独场强的 {{13a7}}。">For multiple charges, the resultant <em>E</em> is the <span class="blank-wrap"><input class="blank" data-id="13a7" data-ans="vector sum" style="width:105px;" /><span class="teacher-ans">vector sum</span></span> of individual field strengths.</li>
+            <li data-zh="两平行异号带电板之间的电场是 {{13a8}} 的，方向垂直指向 {{13a9}} 极板。">Between parallel oppositely charged plates, the electric field is <span class="blank-wrap"><input class="blank" data-id="13a8" data-ans="uniform" style="width:90px;" /><span class="teacher-ans">uniform</span></span> and points perpendicularly towards the <span class="blank-wrap"><input class="blank" data-id="13a9" data-ans="negative" style="width:90px;" /><span class="teacher-ans">negative</span></span> plate.</li>
           </ol>
 
           <div class="quick-check">
             <div class="qc-header">
               <span class="qc-badge">⚡ Quick Check 9, 10 &amp; 11</span>
-              <button class="btn btn-sm no-print" data-toggle="c1-qc9-sol">👁️ Show Model Calculations</button>
+              <button class="btn btn-sm no-print" data-toggle="c1-qc9-sol" data-zh="👁️ 查看示范计算" data-i18n-mode="inline">👁️ Show Model Calculations</button>
             </div>
-            <div><strong>QC 9:</strong> Point charges X (+3×10<sup>−8</sup> C) at A and Y (−5×10<sup>−8</sup> C) at B are 20 cm apart (B is right of A).
+            <div data-zh="<strong>QC 9：</strong>点电荷 X (+3×10⁻⁸ C) 在 A 点，Y (−5×10⁻⁸ C) 在 B 点，相距 20 cm（B 在 A 右侧）。(a) Y 在 A 点的场强 = {{1qc9a}} N C⁻¹（向 {{1qc9a2}}）。(b) X 在 B 点的场强 = {{1qc9b}} N C⁻¹（向 {{1qc9b2}}）。(c) (a) 与 (b) 相等吗？{{1qc9c}}。(d) X 与 Y 所受静电力大小相等吗？{{1qc9d}}。"><strong>QC 9:</strong> Point charges X (+3×10<sup>−8</sup> C) at A and Y (−5×10<sup>−8</sup> C) at B are 20 cm apart (B is right of A).
               (a) <em>E</em> at A due to Y = <span class="blank-wrap"><input class="blank" data-id="1qc9a" data-ans="11200|11 200|1.12e4" style="width:85px;" /><span class="teacher-ans">11 200</span></span> N C<sup>−1</sup> (towards <span class="blank-wrap"><input class="blank" data-id="1qc9a2" data-ans="right" style="width:65px;" /><span class="teacher-ans">right</span></span>).
               (b) <em>E</em> at B due to X = <span class="blank-wrap"><input class="blank" data-id="1qc9b" data-ans="6740|6740" style="width:80px;" /><span class="teacher-ans">6740</span></span> N C<sup>−1</sup> (towards <span class="blank-wrap"><input class="blank" data-id="1qc9b2" data-ans="right" style="width:65px;" /><span class="teacher-ans">right</span></span>).
               Are (a) and (b) equal? <span class="blank-wrap"><select class="blank-select" data-id="1qc9c" data-ans="No"><option value="">--</option><option>Yes</option><option>No</option></select><span class="teacher-ans">No</span></span>.
               Are the magnitudes of forces on X and Y equal? <span class="blank-wrap"><select class="blank-select" data-id="1qc9d" data-ans="Yes"><option value="">--</option><option>Yes</option><option>No</option></select><span class="teacher-ans">Yes</span></span>.
             </div>
-            <div style="margin-top:8px;"><strong>QC 10:</strong> M (+20 nC) is 8 cm left of Y; N (−40 nC) is 4 cm below Y. Resultant <em>E</em><sub>r</sub> at Y = <span class="blank-wrap"><input class="blank" data-id="1qc10a" data-ans="227000|227 000|2.27e5" style="width:90px;" /><span class="teacher-ans">227 000</span></span> N C<sup>−1</sup> at <span class="blank-wrap"><input class="blank" data-id="1qc10b" data-ans="82.9|82.9°" style="width:70px;" /><span class="teacher-ans">82.9°</span></span> below the horizontal.</div>
-            <div style="margin-top:8px;"><strong>QC 11:</strong> A particle (<em>m</em> = 8×10<sup>−26</sup> kg) flies straight horizontally between horizontal plates 4 cm apart (top plate +, voltage 2×10<sup>−7</sup> V). Since electrostatic force = <em>mg</em> points <span class="blank-wrap"><input class="blank" data-id="1qc11a" data-ans="upwards|upward|up" style="width:85px;" /><span class="teacher-ans">upwards</span></span>, the particle carries a <span class="blank-wrap"><input class="blank" data-id="1qc11b" data-ans="negative" style="width:85px;" /><span class="teacher-ans">negative</span></span> charge of magnitude <span class="blank-wrap"><input class="blank" data-id="1qc11c" data-ans="1.57e-19|1.57×10^-19|1.57*10^-19" style="width:110px;" placeholder="e.g. 1.57e-19" /><span class="teacher-ans">1.57 × 10⁻¹⁹</span></span> C. Because the field is <span class="blank-wrap"><input class="blank" data-id="1qc11d" data-ans="uniform" style="width:85px;" /><span class="teacher-ans">uniform</span></span>, entering higher produces the same deflection.</div>
-            <div id="c1-qc9-sol" class="model-sol teacher-reveal hidden">
+            <div style="margin-top:8px;" data-zh="<strong>QC 10：</strong>M (+20 nC) 在 Y 左侧 8 cm，N (−40 nC) 在 Y 下方 4 cm。Y 点合场强 <em>E</em><sub>r</sub> = {{1qc10a}} N C⁻¹，方向为水平向下 {{1qc10b}}。"><strong>QC 10:</strong> M (+20 nC) is 8 cm left of Y; N (−40 nC) is 4 cm below Y. Resultant <em>E</em><sub>r</sub> at Y = <span class="blank-wrap"><input class="blank" data-id="1qc10a" data-ans="227000|227 000|2.27e5" style="width:90px;" /><span class="teacher-ans">227 000</span></span> N C<sup>−1</sup> at <span class="blank-wrap"><input class="blank" data-id="1qc10b" data-ans="82.9|82.9°" style="width:70px;" /><span class="teacher-ans">82.9°</span></span> below the horizontal.</div>
+            <div style="margin-top:8px;" data-zh="<strong>QC 11：</strong>带电微粒 (<em>m</em> = 8×10⁻²⁶ kg) 水平直线穿过间距 4 cm 的水平极板（上板正，电压 2×10⁻⁷ V）。静电力 = <em>mg</em> 指向 {{1qc11a}}，故微粒带 {{1qc11b}} 电荷，电量大小为 {{1qc11c}} C。因极板间电场 {{1qc11d}}，从略高处射入时偏转量相同。"><strong>QC 11:</strong> A particle (<em>m</em> = 8×10<sup>−26</sup> kg) flies straight horizontally between horizontal plates 4 cm apart (top plate +, voltage 2×10<sup>−7</sup> V). Since electrostatic force = <em>mg</em> points <span class="blank-wrap"><input class="blank" data-id="1qc11a" data-ans="upwards|upward|up" style="width:85px;" /><span class="teacher-ans">upwards</span></span>, the particle carries a <span class="blank-wrap"><input class="blank" data-id="1qc11b" data-ans="negative" style="width:85px;" /><span class="teacher-ans">negative</span></span> charge of magnitude <span class="blank-wrap"><input class="blank" data-id="1qc11c" data-ans="1.57e-19|1.57×10^-19|1.57*10^-19" style="width:110px;" placeholder="e.g. 1.57e-19" /><span class="teacher-ans">1.57 × 10⁻¹⁹</span></span> C. Because the field is <span class="blank-wrap"><input class="blank" data-id="1qc11d" data-ans="uniform" style="width:85px;" /><span class="teacher-ans">uniform</span></span>, entering higher produces the same deflection.</div>
+            <div id="c1-qc9-sol" class="model-sol teacher-reveal hidden" data-zh="QC 9：E_A = 11 200 N C⁻¹（右），E_B = 6740 N C⁻¹（右）；牛顿第三定律保证两力等大。<br/>QC 10：E_M = 28 100（右），E_N = 225 000（下）⇒ E_r = 227 000 N C⁻¹，θ = 82.9°。<br/>QC 11：q(V/d) = mg ⇒ q = 1.57×10⁻¹⁹ C（负电荷）。">
               QC 9: E_A = k(5×10⁻⁸)/0.2² = 11 200 N C⁻¹ (right); E_B = k(3×10⁻⁸)/0.2² = 6740 N C⁻¹ (right). Forces are equal by Newton's 3rd Law.<br/>
               QC 10: E_M = 28 100 N C⁻¹ (right), E_N = 225 000 N C⁻¹ (down) ⇒ E_r = √(E_M² + E_N²) = 227 000 N C⁻¹, tan θ = 225 000 / 28 100 ⇒ θ = 82.9°.<br/>
               QC 11: q(V/d) = mg ⇒ q = (8×10⁻²⁶)(9.81)(0.04)/(2×10⁻⁷) = 1.57×10⁻¹⁹ C (negative).
@@ -315,13 +308,12 @@
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title">Electric field patterns</h3></div>
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="电场线图案" data-i18n-mode="inline">Electric field patterns</h3></div>
 
           <div class="diagram-row">
             <div class="diagram-card">
-              <div style="font-size:13px; font-weight:700; color:#0f3d7a;">Isolated Point Charges</div>
+              <div style="font-size:13px; font-weight:700; color:#0f3d7a;" data-zh="孤立点电荷" data-i18n-mode="inline">Isolated Point Charges</div>
               <svg viewBox="0 0 320 120">
-                <!-- Positive -->
                 <circle cx="80" cy="60" r="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
                 <text x="80" y="66" text-anchor="middle" font-size="18" font-weight="800" fill="#dc2626">+</text>
                 <g stroke="#dc2626" stroke-width="1.8">
@@ -332,7 +324,6 @@
                 </g>
                 <polygon points="80,8 75,18 85,18" fill="#dc2626" />
                 <polygon points="132,60 122,55 122,65" fill="#dc2626" />
-                <!-- Negative -->
                 <circle cx="240" cy="60" r="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
                 <text x="240" y="66" text-anchor="middle" font-size="20" font-weight="800" fill="#2563eb">−</text>
                 <g stroke="#2563eb" stroke-width="1.8">
@@ -346,7 +337,7 @@
               </svg>
             </div>
             <div class="diagram-card">
-              <div style="font-size:13px; font-weight:700; color:#0f3d7a;">Uniform Field Between Parallel Plates</div>
+              <div style="font-size:13px; font-weight:700; color:#0f3d7a;" data-zh="平行带电板间的匀强电场" data-i18n-mode="inline">Uniform Field Between Parallel Plates</div>
               <svg viewBox="0 0 320 120">
                 <rect x="45" y="16" width="230" height="10" rx="3" fill="#dc2626" />
                 <text x="160" y="13" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">+  +  +  +  +  +  +</text>
@@ -367,27 +358,28 @@
           </div>
 
           <ol class="ws-list">
-            <li>We use <span class="blank-wrap"><input class="blank" data-id="13b1" data-ans="field lines|electric field lines" style="width:120px;" /><span class="teacher-ans">field lines</span></span> to represent electric fields.</li>
-            <li>Field lines point radially <span class="blank-wrap"><input class="blank" data-id="13b2" data-ans="outwards|outward" style="width:85px;" /><span class="teacher-ans">outwards</span></span> from a <span class="blank-wrap"><input class="blank" data-id="13b3" data-ans="positive" style="width:80px;" /><span class="teacher-ans">positive</span></span> charge and <span class="blank-wrap"><input class="blank" data-id="13b4" data-ans="inwards|inward" style="width:80px;" /><span class="teacher-ans">inwards</span></span> towards a <span class="blank-wrap"><input class="blank" data-id="13b5" data-ans="negative" style="width:80px;" /><span class="teacher-ans">negative</span></span> charge.</li>
-            <li>The arrow indicates the <span class="blank-wrap"><input class="blank" data-id="13b6" data-ans="direction" style="width:90px;" /><span class="teacher-ans">direction</span></span> of the field; denser field lines mean a <span class="blank-wrap"><input class="blank" data-id="13b7" data-ans="stronger" style="width:85px;" /><span class="teacher-ans">stronger</span></span> field; field lines never cross.</li>
-            <li>Between parallel plates, field lines are <span class="blank-wrap"><input class="blank" data-id="13b8" data-ans="uniformly|evenly" style="width:95px;" /><span class="teacher-ans">uniformly</span></span> distributed. On curved field lines, the <span class="blank-wrap"><input class="blank" data-id="13b9" data-ans="tangent" style="width:85px;" /><span class="teacher-ans">tangent</span></span> at a point shows the field direction.</li>
+            <li data-zh="我们用 {{13b1}} 来表示电场。">We use <span class="blank-wrap"><input class="blank" data-id="13b1" data-ans="field lines|electric field lines" style="width:120px;" /><span class="teacher-ans">field lines</span></span> to represent electric fields.</li>
+            <li data-zh="电场线从 {{13b3}} 电荷径向指向 {{13b2}}，并径向指向 {{13b4}} 进入 {{13b5}} 电荷。">Field lines point radially <span class="blank-wrap"><input class="blank" data-id="13b2" data-ans="outwards|outward" style="width:85px;" /><span class="teacher-ans">outwards</span></span> from a <span class="blank-wrap"><input class="blank" data-id="13b3" data-ans="positive" style="width:80px;" /><span class="teacher-ans">positive</span></span> charge and <span class="blank-wrap"><input class="blank" data-id="13b4" data-ans="inwards|inward" style="width:80px;" /><span class="teacher-ans">inwards</span></span> towards a <span class="blank-wrap"><input class="blank" data-id="13b5" data-ans="negative" style="width:80px;" /><span class="teacher-ans">negative</span></span> charge.</li>
+            <li data-zh="箭头表示电场的 {{13b6}}；场线越密表示电场 {{13b7}}；场线永不相交。">The arrow indicates the <span class="blank-wrap"><input class="blank" data-id="13b6" data-ans="direction" style="width:90px;" /><span class="teacher-ans">direction</span></span> of the field; denser field lines mean a <span class="blank-wrap"><input class="blank" data-id="13b7" data-ans="stronger" style="width:85px;" /><span class="teacher-ans">stronger</span></span> field; field lines never cross.</li>
+            <li data-zh="平行板间的电场线 {{13b8}} 分布。曲线电场线上某点的 {{13b9}} 方向即该点场强方向。">Between parallel plates, field lines are <span class="blank-wrap"><input class="blank" data-id="13b8" data-ans="uniformly|evenly" style="width:95px;" /><span class="teacher-ans">uniformly</span></span> distributed. On curved field lines, the <span class="blank-wrap"><input class="blank" data-id="13b9" data-ans="tangent" style="width:85px;" /><span class="teacher-ans">tangent</span></span> at a point shows the field direction.</li>
           </ol>
 
           <div class="quick-check">
             <div class="qc-header"><span class="qc-badge">⚡ Quick Check 12</span></div>
-            <div>(a) Around a point charge (X closer than Y): field strength at X is <span class="blank-wrap"><input class="blank" data-id="1qc12a1" data-ans="greater|stronger|larger" style="width:85px;" /><span class="teacher-ans">greater</span></span> than at Y; field strength <span class="blank-wrap"><input class="blank" data-id="1qc12a2" data-ans="decreases" style="width:90px;" /><span class="teacher-ans">decreases</span></span> as distance increases.</div>
-            <div style="margin-top:6px;">(b) Between parallel charged plates (two interior regions X and Y): field strength at X is <span class="blank-wrap"><input class="blank" data-id="1qc12b1" data-ans="the same as|equal to" style="width:110px;" /><span class="teacher-ans">the same as</span></span> that at Y because the field is <span class="blank-wrap"><input class="blank" data-id="1qc12b2" data-ans="uniform" style="width:85px;" /><span class="teacher-ans">uniform</span></span>.</div>
+            <div data-zh="(a) 点电荷周围（X 较 Y 近）：X 区场强比 Y 区 {{1qc12a1}}；距离增大时场强 {{1qc12a2}}。">(a) Around a point charge (X closer than Y): field strength at X is <span class="blank-wrap"><input class="blank" data-id="1qc12a1" data-ans="greater|stronger|larger" style="width:85px;" /><span class="teacher-ans">greater</span></span> than at Y; field strength <span class="blank-wrap"><input class="blank" data-id="1qc12a2" data-ans="decreases" style="width:90px;" /><span class="teacher-ans">decreases</span></span> as distance increases.</div>
+            <div style="margin-top:6px;" data-zh="(b) 平行板内部两区 X 与 Y：X 区场强与 Y 区 {{1qc12b1}}，因为板间电场是 {{1qc12b2}} 的。">(b) Between parallel charged plates (two interior regions X and Y): field strength at X is <span class="blank-wrap"><input class="blank" data-id="1qc12b1" data-ans="the same as|equal to" style="width:110px;" /><span class="teacher-ans">the same as</span></span> that at Y because the field is <span class="blank-wrap"><input class="blank" data-id="1qc12b2" data-ans="uniform" style="width:85px;" /><span class="teacher-ans">uniform</span></span>.</div>
           </div>
         </div>
       </section>
 
       <footer class="ws-footer">
-        <span>Oxford Physics at Work for HKDSE · Book 4 Chapter 1 Electrostatics</span>
-        <a href="ch2_current_voltage_resistance.html" style="color:var(--oxford); font-weight:700; text-decoration:none;">Next: Chapter 2 →</a>
+        <span data-zh="牛津 HKDSE 物理 · 第四册 第 1 章 静电学" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 4 Chapter 1 Electrostatics</span>
+        <a href="ch2_current_voltage_resistance.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一章：第 2 章 →" data-i18n-mode="inline">Next: Chapter 2 →</a>
       </footer>
     </article>
   </div>
 
+  <script src="i18n_core.js"></script>
   <script src="shared.js"></script>
 </body>
 </html>

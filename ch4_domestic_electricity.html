@@ -36,8 +36,8 @@
     <article class="sheet">
       <header class="ws-masthead">
         <div>
-          <div class="ws-series">Physics at Work for HKDSE · Book 4 Lesson Worksheet</div>
-          <h1 class="ws-ch-title">Chapter 4 · Domestic Electricity</h1>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第四册课堂工作纸" data-i18n-mode="inline">Physics at Work for HKDSE · Book 4 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 4 章 · 家居用电与交流电" data-i18n-mode="inline">Chapter 4 · Domestic Electricity</h1>
         </div>
         <div class="ws-student-meta">
           <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
@@ -47,87 +47,80 @@
       </header>
 
       <nav class="sec-nav no-print">
-        <a href="#s4-1">4.1 Power &amp; energy consumption</a>
-        <a href="#s4-2">4.2 Wiring &amp; safety features</a>
-        <a href="#s4-3">4.3 Alternating current (Ext)</a>
+        <a href="#s4-1" data-zh="4.1 电功率与用电量" data-i18n-mode="inline">4.1 Power &amp; energy consumption</a>
+        <a href="#s4-2" data-zh="4.2 接线与安全装置" data-i18n-mode="inline">4.2 Wiring &amp; safety features</a>
+        <a href="#s4-3" data-zh="4.3 交流电 (延展)" data-i18n-mode="inline">4.3 Alternating current (Ext)</a>
       </nav>
 
-      <!-- ============================================================ -->
-      <!-- SECTION 4.1 POWER AND ENERGY CONSUMPTION                     -->
-      <!-- ============================================================ -->
+      <!-- SECTION 4.1 -->
       <section class="section-block" id="s4-1">
-        <div class="sec-banner"><span class="sec-num">4.1</span><h2 class="sec-name">Power and energy consumption of domestic appliances</h2></div>
+        <div class="sec-banner"><span class="sec-num">4.1</span><h2 class="sec-name" data-zh="家居电器的功率与能耗" data-i18n-mode="inline">Power and energy consumption of domestic appliances</h2></div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title">Power rating and mains voltage</h3></div>
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="额定功率与市电电压" data-i18n-mode="inline">Power rating and mains voltage</h3></div>
           <ol class="ws-list">
-            <li>Domestic appliances are powered by the <span class="blank-wrap"><input class="blank" data-id="41a1" data-ans="mains supply|mains" style="width:120px;" /><span class="teacher-ans">mains supply</span></span>.</li>
-            <li>The <span class="blank-wrap"><input class="blank" data-id="41a2" data-ans="power rating" style="width:115px;" /><span class="teacher-ans">power rating</span></span> (e.g. ‘220 V, 500 W’) means: when operated at <span class="blank-wrap"><input class="blank" data-id="41a3" data-ans="220 V|220V" style="width:70px;" /><span class="teacher-ans">220 V</span></span>, its power is <span class="blank-wrap"><input class="blank" data-id="41a4" data-ans="500 W|500W" style="width:70px;" /><span class="teacher-ans">500 W</span></span>.</li>
-            <li>The mains voltage in Hong Kong is <span class="blank-wrap"><input class="blank" data-id="41a5" data-ans="220" style="width:65px;" /><span class="teacher-ans">220</span></span> V.</li>
+            <li data-zh="家居电器由 {{41a1}} 供电。">Domestic appliances are powered by the <span class="blank-wrap"><input class="blank" data-id="41a1" data-ans="mains supply|mains" style="width:120px;" /><span class="teacher-ans">mains supply</span></span>.</li>
+            <li data-zh="电器的 {{41a2}}（如 ‘220 V, 500 W’）表示：在 {{41a3}} 下工作时，其功率为 {{41a4}}。">The <span class="blank-wrap"><input class="blank" data-id="41a2" data-ans="power rating" style="width:115px;" /><span class="teacher-ans">power rating</span></span> (e.g. ‘220 V, 500 W’) means: when operated at <span class="blank-wrap"><input class="blank" data-id="41a3" data-ans="220 V|220V" style="width:70px;" /><span class="teacher-ans">220 V</span></span>, its power is <span class="blank-wrap"><input class="blank" data-id="41a4" data-ans="500 W|500W" style="width:70px;" /><span class="teacher-ans">500 W</span></span>.</li>
+            <li data-zh="香港的市电电压为 {{41a5}} V。">The mains voltage in Hong Kong is <span class="blank-wrap"><input class="blank" data-id="41a5" data-ans="220" style="width:65px;" /><span class="teacher-ans">220</span></span> V.</li>
           </ol>
 
           <div class="quick-check">
             <div class="qc-header">
               <span class="qc-badge">⚡ Quick Check 1 &amp; 2</span>
-              <button class="btn btn-sm no-print" data-toggle="c4-qc1-sol">👁️ Show Model Steps</button>
+              <button class="btn btn-sm no-print" data-toggle="c4-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
             </div>
-            <div><strong>QC 1:</strong> An electric kettle is rated ‘220 V, 1000 W’. (a) Resistance <em>R</em> = <span class="blank-wrap"><input class="blank" data-id="4qc1a" data-ans="48.4|48.4 ohm" style="width:70px;" /><span class="teacher-ans">48.4</span></span> &Omega;. (b) Power dissipated when connected to 110 V mains = <span class="blank-wrap"><input class="blank" data-id="4qc1b" data-ans="250|250 W" style="width:70px;" /><span class="teacher-ans">250</span></span> W.</div>
-            <div style="margin-top:8px;">
+            <div data-zh="<strong>QC 1：</strong>电热水壶标称 ‘220 V, 1000 W’。(a) 电阻 <em>R</em> = {{4qc1a}} Ω。(b) 改接 110 V 市电时的功率 = {{4qc1b}} W。"><strong>QC 1:</strong> An electric kettle is rated ‘220 V, 1000 W’. (a) Resistance <em>R</em> = <span class="blank-wrap"><input class="blank" data-id="4qc1a" data-ans="48.4|48.4 ohm" style="width:70px;" /><span class="teacher-ans">48.4</span></span> &Omega;. (b) Power dissipated when connected to 110 V mains = <span class="blank-wrap"><input class="blank" data-id="4qc1b" data-ans="250|250 W" style="width:70px;" /><span class="teacher-ans">250</span></span> W.</div>
+            <div style="margin-top:8px;" data-zh="<strong>QC 2：</strong>灯泡 L₁ (‘220 V, 60 W’) 与 L₂ (‘220 V, 20 W’)：<br/>(a) <strong>串联</strong>接 220 V：由 <em>R = V²/P</em>，{{4qc2a1}} 电阻较大；因 {{4qc2a2}} 相同，由 <em>P</em> = {{4qc2a3}}，{{4qc2a4}} 耗散功率更大。<br/>(b) <strong>并联</strong>接 110 V：由 <em>R = V²/P</em>，{{4qc2b1}} 电阻较小；因 {{4qc2b2}} 相同，由 <em>P</em> = {{4qc2b3}}，{{4qc2b4}} 耗散功率更大。">
               <strong>QC 2:</strong> Bulb L₁ (‘220 V, 60 W’) and bulb L₂ (‘220 V, 20 W’):<br/>
               (a) Connected in <strong>series</strong> across 220 V: by <em>R</em> = <em>V</em><sup>2</sup>/<em>P</em>, bulb <span class="blank-wrap"><input class="blank" data-id="4qc2a1" data-ans="L2|L_2" style="width:55px;" /><span class="teacher-ans">L₂</span></span> has larger resistance. Since <span class="blank-wrap"><input class="blank" data-id="4qc2a2" data-ans="current" style="width:80px;" /><span class="teacher-ans">current</span></span> is the same, by <em>P</em> = <span class="blank-wrap"><input class="blank" data-id="4qc2a3" data-ans="I^2R|I2R|I²R" style="width:65px;" /><span class="teacher-ans">I²R</span></span>, bulb <span class="blank-wrap"><input class="blank" data-id="4qc2a4" data-ans="L2|L_2" style="width:55px;" /><span class="teacher-ans">L₂</span></span> dissipates higher power.<br/>
               (b) Connected in <strong>parallel</strong> across 110 V: by <em>R</em> = <em>V</em><sup>2</sup>/<em>P</em>, bulb <span class="blank-wrap"><input class="blank" data-id="4qc2b1" data-ans="L1|L_1" style="width:55px;" /><span class="teacher-ans">L₁</span></span> has smaller resistance. Since <span class="blank-wrap"><input class="blank" data-id="4qc2b2" data-ans="voltage|p.d.|potential difference" style="width:85px;" /><span class="teacher-ans">voltage</span></span> is the same, by <em>P</em> = <span class="blank-wrap"><input class="blank" data-id="4qc2b3" data-ans="V^2/R|V2/R|V²/R" style="width:70px;" /><span class="teacher-ans">V²/R</span></span>, bulb <span class="blank-wrap"><input class="blank" data-id="4qc2b4" data-ans="L1|L_1" style="width:55px;" /><span class="teacher-ans">L₁</span></span> dissipates higher power.
             </div>
-            <div id="c4-qc1-sol" class="model-sol teacher-reveal hidden">
+            <div id="c4-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：R = 220²/1000 = 48.4 Ω；接 110 V（电压减半）时 P = 110²/48.4 = 250 W（变为 1/4！）。">
               QC 1: R = V²/P = 220² / 1000 = 48.4 Ω; at 110 V (half voltage), P = 110² / 48.4 = 250 W (one-quarter power!).
             </div>
           </div>
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title">Energy consumption (kW h)</h3></div>
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="用电量 (kW h)" data-i18n-mode="inline">Energy consumption (kW h)</h3></div>
           <ol class="ws-list">
-            <li>Electricity bills measure energy in <span class="blank-wrap"><input class="blank" data-id="41b1" data-ans="kilowatt-hours|kilowatt-hour|kilowatt hours" style="width:140px;" /><span class="teacher-ans">kilowatt-hours</span></span> (kW h). 1 kW h = <span class="blank-wrap"><input class="blank" data-id="41b2" data-ans="1000" style="width:65px;" /><span class="teacher-ans">1000</span></span> W × <span class="blank-wrap"><input class="blank" data-id="41b3" data-ans="3600|60*60|60x60" style="width:75px;" /><span class="teacher-ans">3600</span></span> s = <span class="blank-wrap"><input class="blank" data-id="41b4" data-ans="3.6e6|3.6*10^6|3.6×10^6|3600000" style="width:105px;" /><span class="teacher-ans">3.6 × 10⁶</span></span> J.</li>
+            <li data-zh="电费单以 {{41b1}} (kW h) 计量电能。1 kW h = {{41b2}} W × {{41b3}} s = {{41b4}} J。">Electricity bills measure energy in <span class="blank-wrap"><input class="blank" data-id="41b1" data-ans="kilowatt-hours|kilowatt-hour|kilowatt hours" style="width:140px;" /><span class="teacher-ans">kilowatt-hours</span></span> (kW h). 1 kW h = <span class="blank-wrap"><input class="blank" data-id="41b2" data-ans="1000" style="width:65px;" /><span class="teacher-ans">1000</span></span> W × <span class="blank-wrap"><input class="blank" data-id="41b3" data-ans="3600|60*60|60x60" style="width:75px;" /><span class="teacher-ans">3600</span></span> s = <span class="blank-wrap"><input class="blank" data-id="41b4" data-ans="3.6e6|3.6*10^6|3.6×10^6|3600000" style="width:105px;" /><span class="teacher-ans">3.6 × 10⁶</span></span> J.</li>
           </ol>
 
           <div class="quick-check">
             <div class="qc-header"><span class="qc-badge">⚡ Quick Check 3</span></div>
-            <div>Suppose 1 kW h costs <strong>$1.1</strong>:</div>
+            <div data-zh="设每度电 (1 kW h) 收费 <strong>$1.1</strong>：">Suppose 1 kW h costs <strong>$1.1</strong>:</div>
             <div class="qc-solution">
-              (a) 150-W TV operating for 2 hours: <em>E</em> = <span class="blank-wrap"><input class="blank" data-id="4qc3a1" data-ans="0.3|0.3 kW h" style="width:60px;" /><span class="teacher-ans">0.3</span></span> kW h; Cost = $<span class="blank-wrap"><input class="blank" data-id="4qc3a2" data-ans="0.33" style="width:65px;" /><span class="teacher-ans">0.33</span></span>.<br/>
-              (b) 3-kW water heater operating for 15 minutes: <em>E</em> = <span class="blank-wrap"><input class="blank" data-id="4qc3b1" data-ans="0.75|0.75 kW h" style="width:60px;" /><span class="teacher-ans">0.75</span></span> kW h; Cost = $<span class="blank-wrap"><input class="blank" data-id="4qc3b2" data-ans="0.825|0.83" style="width:65px;" /><span class="teacher-ans">0.825</span></span>.
+              <div data-zh="(a) 150 W 电视使用 2 小时：<em>E</em> = {{4qc3a1}} kW h；电费 = ${{4qc3a2}}。<br/>(b) 3 kW 热水器使用 15 分钟：<em>E</em> = {{4qc3b1}} kW h；电费 = ${{4qc3b2}}。">
+                (a) 150-W TV operating for 2 hours: <em>E</em> = <span class="blank-wrap"><input class="blank" data-id="4qc3a1" data-ans="0.3|0.3 kW h" style="width:60px;" /><span class="teacher-ans">0.3</span></span> kW h; Cost = $<span class="blank-wrap"><input class="blank" data-id="4qc3a2" data-ans="0.33" style="width:65px;" /><span class="teacher-ans">0.33</span></span>.<br/>
+                (b) 3-kW water heater operating for 15 minutes: <em>E</em> = <span class="blank-wrap"><input class="blank" data-id="4qc3b1" data-ans="0.75|0.75 kW h" style="width:60px;" /><span class="teacher-ans">0.75</span></span> kW h; Cost = $<span class="blank-wrap"><input class="blank" data-id="4qc3b2" data-ans="0.825|0.83" style="width:65px;" /><span class="teacher-ans">0.825</span></span>.
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ============================================================ -->
-      <!-- SECTION 4.2 WIRING AND SAFETY FEATURES                       -->
-      <!-- ============================================================ -->
+      <!-- SECTION 4.2 -->
       <section class="section-block" id="s4-2">
-        <div class="sec-banner"><span class="sec-num">4.2</span><h2 class="sec-name">Wiring and safety features of domestic electricity</h2></div>
+        <div class="sec-banner"><span class="sec-num">4.2</span><h2 class="sec-name" data-zh="家居接线与安全装置" data-i18n-mode="inline">Wiring and safety features of domestic electricity</h2></div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title">Household wiring &amp; 3-pin plug</h3></div>
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="家居布线与三脚插头" data-i18n-mode="inline">Household wiring &amp; 3-pin plug</h3></div>
 
           <div class="diagram-card" style="margin-bottom:12px;">
             <svg viewBox="0 0 380 175" style="max-width:365px;">
-              <!-- Plug body -->
               <rect x="75" y="18" width="230" height="135" rx="18" fill="#f8fafc" stroke="#334155" stroke-width="2.4" />
-              <!-- Earth pin (Top centre, Green/Yellow) -->
               <rect x="176" y="30" width="28" height="24" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="2.2" />
               <text x="190" y="46" text-anchor="middle" font-size="12" font-weight="800" fill="#15803d">E</text>
               <line x1="190" y1="54" x2="190" y2="145" stroke="#16a34a" stroke-width="4" stroke-dasharray="7 5" />
               <text x="190" y="169" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">Earth (Green/Yellow · 0 V)</text>
-              <!-- Neutral pin (Left, Blue) -->
               <rect x="102" y="76" width="28" height="22" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2" />
               <text x="116" y="91" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">N</text>
               <path d="M 116 98 L 116 132 L 165 132 L 165 148" fill="none" stroke="#2563eb" stroke-width="4" />
               <text x="48" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">Neutral</text>
               <text x="48" y="102" text-anchor="middle" font-size="11" fill="#475569">(Blue · 0 V)</text>
-              <!-- Live pin (Right, Brown) + Fuse -->
               <rect x="250" y="76" width="28" height="22" rx="3" fill="#fef3c7" stroke="#92400e" stroke-width="2.2" />
               <text x="264" y="91" text-anchor="middle" font-size="12" font-weight="800" fill="#92400e">L</text>
-              <!-- Fuse cartridge in Live path -->
               <rect x="252" y="106" width="24" height="26" rx="3" fill="#fee2e2" stroke="#c81e1e" stroke-width="2" />
               <line x1="264" y1="106" x2="264" y2="132" stroke="#c81e1e" stroke-width="1.6" />
               <path d="M 264 98 L 264 106 M 264 132 L 264 138 L 215 138 L 215 148" fill="none" stroke="#92400e" stroke-width="4" />
@@ -137,52 +130,48 @@
           </div>
 
           <ol class="ws-list">
-            <li>Three wires in a cable: (a) <span class="blank-wrap"><input class="blank" data-id="42a1" data-ans="live" style="width:70px;" /><span class="teacher-ans">live</span></span> (L, brown); (b) <span class="blank-wrap"><input class="blank" data-id="42a2" data-ans="neutral" style="width:80px;" /><span class="teacher-ans">neutral</span></span> (N, blue); (c) <span class="blank-wrap"><input class="blank" data-id="42a3" data-ans="earth" style="width:70px;" /><span class="teacher-ans">earth</span></span> (E, green &amp; yellow).</li>
-            <li>The neutral wire stays at <span class="blank-wrap"><input class="blank" data-id="42a4" data-ans="0|0 V" style="width:55px;" /><span class="teacher-ans">0</span></span> V; the <span class="blank-wrap"><input class="blank" data-id="42a5" data-ans="live" style="width:70px;" /><span class="teacher-ans">live</span></span> wire oscillates between +<em>V</em><sub>p</sub> and −<em>V</em><sub>p</sub>, producing an <span class="blank-wrap"><input class="blank" data-id="42a6" data-ans="alternating" style="width:105px;" /><span class="teacher-ans">alternating</span></span> current (a.c.).</li>
-            <li>Household sockets are wired in <span class="blank-wrap"><input class="blank" data-id="42a7" data-ans="parallel" style="width:85px;" /><span class="teacher-ans">parallel</span></span> so appliances work independently at the same <span class="blank-wrap"><input class="blank" data-id="42a8" data-ans="mains|supply" style="width:75px;" /><span class="teacher-ans">mains</span></span> voltage. Each branch in the consumer unit has a <span class="blank-wrap"><input class="blank" data-id="42a9" data-ans="circuit breaker" style="width:125px;" /><span class="teacher-ans">circuit breaker</span></span>, and total usage is logged by the <span class="blank-wrap"><input class="blank" data-id="42a10" data-ans="kilowatt-hour meter|kW h meter" style="width:155px;" /><span class="teacher-ans">kilowatt-hour meter</span></span>.</li>
+            <li data-zh="三芯电缆包含：(a) {{42a1}}（L，棕色）；(b) {{42a2}}（N，蓝色）；(c) {{42a3}}（E，黄绿色）。">Three wires in a cable: (a) <span class="blank-wrap"><input class="blank" data-id="42a1" data-ans="live" style="width:70px;" /><span class="teacher-ans">live</span></span> (L, brown); (b) <span class="blank-wrap"><input class="blank" data-id="42a2" data-ans="neutral" style="width:80px;" /><span class="teacher-ans">neutral</span></span> (N, blue); (c) <span class="blank-wrap"><input class="blank" data-id="42a3" data-ans="earth" style="width:70px;" /><span class="teacher-ans">earth</span></span> (E, green &amp; yellow).</li>
+            <li data-zh="零线电势维持在 {{42a4}} V；{{42a5}} 电势在 +<em>V</em><sub>p</sub> 与 −<em>V</em><sub>p</sub> 间周期性交变，产生 {{42a6}} 电流 (a.c.)。">The neutral wire stays at <span class="blank-wrap"><input class="blank" data-id="42a4" data-ans="0|0 V" style="width:55px;" /><span class="teacher-ans">0</span></span> V; the <span class="blank-wrap"><input class="blank" data-id="42a5" data-ans="live" style="width:70px;" /><span class="teacher-ans">live</span></span> wire oscillates between +<em>V</em><sub>p</sub> and −<em>V</em><sub>p</sub>, producing an <span class="blank-wrap"><input class="blank" data-id="42a6" data-ans="alternating" style="width:105px;" /><span class="teacher-ans">alternating</span></span> current (a.c.).</li>
+            <li data-zh="家居插座全部 {{42a7}} 连接，使各电器独立工作并获得相同的 {{42a8}} 电压。配电箱每条支路装有 {{42a9}}，总耗电量由 {{42a10}} 记录。">Household sockets are wired in <span class="blank-wrap"><input class="blank" data-id="42a7" data-ans="parallel" style="width:85px;" /><span class="teacher-ans">parallel</span></span> so appliances work independently at the same <span class="blank-wrap"><input class="blank" data-id="42a8" data-ans="mains|supply" style="width:75px;" /><span class="teacher-ans">mains</span></span> voltage. Each branch in the consumer unit has a <span class="blank-wrap"><input class="blank" data-id="42a9" data-ans="circuit breaker" style="width:125px;" /><span class="teacher-ans">circuit breaker</span></span>, and total usage is logged by the <span class="blank-wrap"><input class="blank" data-id="42a10" data-ans="kilowatt-hour meter|kW h meter" style="width:155px;" /><span class="teacher-ans">kilowatt-hour meter</span></span>.</li>
           </ol>
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title">Safety features (Fuse, Earthing &amp; Double Insulation)</h3></div>
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="安全装置（保险丝、接地与双重绝缘）" data-i18n-mode="inline">Safety features (Fuse, Earthing &amp; Double Insulation)</h3></div>
           <ol class="ws-list">
-            <li>A fuse blows when an <span class="blank-wrap"><input class="blank" data-id="42b1" data-ans="excess|excessive" style="width:80px;" /><span class="teacher-ans">excess</span></span> current passes through. Its fuse value is the <span class="blank-wrap"><input class="blank" data-id="42b2" data-ans="maximum" style="width:90px;" /><span class="teacher-ans">maximum</span></span> continuous current it carries — choose one slightly <span class="blank-wrap"><input class="blank" data-id="42b3" data-ans="larger|higher|greater" style="width:80px;" /><span class="teacher-ans">larger</span></span> than the rated current.</li>
-            <li>Both the fuse and the switch must be placed in the <span class="blank-wrap"><input class="blank" data-id="42b4" data-ans="live" style="width:70px;" /><span class="teacher-ans">live</span></span> wire so the appliance is isolated from high potential when open/blown.</li>
-            <li>If a loose live wire touches a metal case: a large current flows to earth via the <span class="blank-wrap"><input class="blank" data-id="42b5" data-ans="earth" style="width:70px;" /><span class="teacher-ans">earth</span></span> wire, the fuse <span class="blank-wrap"><input class="blank" data-id="42b6" data-ans="blows|melts" style="width:75px;" /><span class="teacher-ans">blows</span></span>, and a person touching the case <span class="blank-wrap"><select class="blank-select" data-id="42b7" data-ans="will not"><option value="">--</option><option>will</option><option>will not</option></select><span class="teacher-ans">will not</span></span> get an electric shock.</li>
-            <li>An appliance with <span class="blank-wrap"><input class="blank" data-id="42b8" data-ans="double insulation" style="width:135px;" /><span class="teacher-ans">double insulation</span></span> (symbol: &#9635;) does not need an <span class="blank-wrap"><input class="blank" data-id="42b9" data-ans="earth" style="width:70px;" /><span class="teacher-ans">earth</span></span> wire.</li>
+            <li data-zh="当有 {{42b1}} 电流流过时保险丝熔断。保险丝额定值指可长期承载的 {{42b2}} 电流，应选略 {{42b3}} 于额定工作电流的规格。">A fuse blows when an <span class="blank-wrap"><input class="blank" data-id="42b1" data-ans="excess|excessive" style="width:80px;" /><span class="teacher-ans">excess</span></span> current passes through. Its fuse value is the <span class="blank-wrap"><input class="blank" data-id="42b2" data-ans="maximum" style="width:90px;" /><span class="teacher-ans">maximum</span></span> continuous current it carries — choose one slightly <span class="blank-wrap"><input class="blank" data-id="42b3" data-ans="larger|higher|greater" style="width:80px;" /><span class="teacher-ans">larger</span></span> than the rated current.</li>
+            <li data-zh="保险丝和开关都必须装在 {{42b4}} 上，断开后使电器脱离高电势。">Both the fuse and the switch must be placed in the <span class="blank-wrap"><input class="blank" data-id="42b4" data-ans="live" style="width:70px;" /><span class="teacher-ans">live</span></span> wire so the appliance is isolated from high potential when open/blown.</li>
+            <li data-zh="若火线松脱触碰金属外壳：大电流经 {{42b5}} 导入大地，保险丝 {{42b6}}，人触碰外壳 {{42b7}} 触电。">If a loose live wire touches a metal case: a large current flows to earth via the <span class="blank-wrap"><input class="blank" data-id="42b5" data-ans="earth" style="width:70px;" /><span class="teacher-ans">earth</span></span> wire, the fuse <span class="blank-wrap"><input class="blank" data-id="42b6" data-ans="blows|melts" style="width:75px;" /><span class="teacher-ans">blows</span></span>, and a person touching the case <span class="blank-wrap"><select class="blank-select" data-id="42b7" data-ans="will not"><option value="">--</option><option>will</option><option>will not</option></select><span class="teacher-ans">will not</span></span> get an electric shock.</li>
+            <li data-zh="具有 {{42b8}}（符号 &#9635;）的电器无需接 {{42b9}}。">An appliance with <span class="blank-wrap"><input class="blank" data-id="42b8" data-ans="double insulation" style="width:135px;" /><span class="teacher-ans">double insulation</span></span> (symbol: &#9635;) does not need an <span class="blank-wrap"><input class="blank" data-id="42b9" data-ans="earth" style="width:70px;" /><span class="teacher-ans">earth</span></span> wire.</li>
           </ol>
 
           <div class="quick-check">
             <div class="qc-header"><span class="qc-badge">⚡ Quick Check 4</span></div>
-            <div>A hair dryer is rated ‘220 V, 1500 W’. Choose a suitable fuse from <strong>6 A, 7 A, or 10 A</strong>:</div>
+            <div data-zh="吹风机标称 ‘220 V, 1500 W’，从 <strong>6 A、7 A、10 A</strong> 中选择合适保险丝：">A hair dryer is rated ‘220 V, 1500 W’. Choose a suitable fuse from <strong>6 A, 7 A, or 10 A</strong>:</div>
             <div class="qc-solution">
-              By <em>P</em> = <span class="blank-wrap"><input class="blank" data-id="4qc4_1" data-ans="VI|IV" style="width:55px;" /><span class="teacher-ans">VI</span></span>, rated current = 1500 / 220 = <span class="blank-wrap"><input class="blank" data-id="4qc4_2" data-ans="6.82|6.82 A" style="width:65px;" /><span class="teacher-ans">6.82</span></span> A. Therefore, a <span class="blank-wrap"><input class="blank" data-id="4qc4_3" data-ans="7 A|7A|7" style="width:60px;" /><span class="teacher-ans">7 A</span></span> fuse is suitable (6 A blows during normal use; 10 A is too large and risks overheating).
+              <div data-zh="由 <em>P</em> = {{4qc4_1}}，额定电流 = 1500 / 220 = {{4qc4_2}} A，因此应选 {{4qc4_3}} 保险丝（6 A 正常即断，10 A 过大有火灾隐患）。">
+                By <em>P</em> = <span class="blank-wrap"><input class="blank" data-id="4qc4_1" data-ans="VI|IV" style="width:55px;" /><span class="teacher-ans">VI</span></span>, rated current = 1500 / 220 = <span class="blank-wrap"><input class="blank" data-id="4qc4_2" data-ans="6.82|6.82 A" style="width:65px;" /><span class="teacher-ans">6.82</span></span> A. Therefore, a <span class="blank-wrap"><input class="blank" data-id="4qc4_3" data-ans="7 A|7A|7" style="width:60px;" /><span class="teacher-ans">7 A</span></span> fuse is suitable (6 A blows during normal use; 10 A is too large and risks overheating).
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ============================================================ -->
-      <!-- SECTION 4.3 ALTERNATING CURRENT (EXT)                        -->
-      <!-- ============================================================ -->
+      <!-- SECTION 4.3 -->
       <section class="section-block" id="s4-3">
-        <div class="sec-banner"><span class="sec-num">4.3</span><h2 class="sec-name">Alternating current &amp; r.m.s. values (Ext)</h2></div>
+        <div class="sec-banner"><span class="sec-num">4.3</span><h2 class="sec-name" data-zh="交流电与均方根值 (延展)" data-i18n-mode="inline">Alternating current &amp; r.m.s. values (Ext)</h2></div>
 
         <div class="diagram-card" style="margin-bottom:12px;">
           <svg viewBox="0 0 420 150" style="max-width:400px;">
-            <!-- Axes -->
             <line x1="35" y1="78" x2="395" y2="78" stroke="#64748b" stroke-width="1.5" />
             <line x1="45" y1="16" x2="45" y2="140" stroke="#64748b" stroke-width="1.5" />
             <text x="398" y="82" font-size="12" font-style="italic" fill="#475569">t</text>
             <text x="30" y="20" font-size="12" font-style="italic" font-weight="700" fill="#475569">V</text>
-            <!-- Sinusoidal curve (2 cycles) -->
             <path d="M 45 78 Q 85 18 125 78 T 205 78 T 285 78 T 365 78" fill="none" stroke="#0f3d7a" stroke-width="2.8" />
-            <!-- Peak Vp and rms line -->
             <line x1="45" y1="33" x2="370" y2="33" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 4" />
             <text x="20" y="37" font-size="11.5" font-weight="700" fill="#dc2626">+Vₚ</text>
             <line x1="45" y1="46" x2="370" y2="46" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="5 3" />
             <text x="335" y="42" font-size="11.5" font-weight="700" fill="#15803d">V_rms = Vₚ/√2</text>
-            <!-- Period T bracket -->
             <line x1="45" y1="126" x2="205" y2="126" stroke="#2563eb" stroke-width="2" />
             <line x1="45" y1="120" x2="45" y2="132" stroke="#2563eb" stroke-width="2" />
             <line x1="205" y1="120" x2="205" y2="132" stroke="#2563eb" stroke-width="2" />
@@ -191,10 +180,10 @@
         </div>
 
         <ol class="ws-list">
-          <li>An a.c. changes its <span class="blank-wrap"><input class="blank" data-id="43a1" data-ans="direction" style="width:90px;" /><span class="teacher-ans">direction</span></span> periodically; a d.c. keeps the same <span class="blank-wrap"><input class="blank" data-id="43a2" data-ans="direction" style="width:90px;" /><span class="teacher-ans">direction</span></span> (though its <span class="blank-wrap"><input class="blank" data-id="43a3" data-ans="magnitude|size" style="width:95px;" /><span class="teacher-ans">magnitude</span></span> may vary).</li>
-          <li>Cycles per second = <span class="blank-wrap"><input class="blank" data-id="43a4" data-ans="frequency" style="width:95px;" /><span class="teacher-ans">frequency</span></span> (<em>f</em>); duration of one cycle = <span class="blank-wrap"><input class="blank" data-id="43a5" data-ans="period" style="width:80px;" /><span class="teacher-ans">period</span></span> (<em>T</em>); maximum value = <span class="blank-wrap"><input class="blank" data-id="43a6" data-ans="peak value|amplitude" style="width:95px;" /><span class="teacher-ans">peak value</span></span> (<em>V</em><sub>p</sub>).</li>
-          <li><strong>r.m.s. value:</strong> If a <span class="blank-wrap"><input class="blank" data-id="43b1" data-ans="steady d.c.|steady dc|d.c." style="width:95px;" /><span class="teacher-ans">steady d.c.</span></span> <em>I</em><sub>dc</sub> generates <span class="blank-wrap"><input class="blank" data-id="43b2" data-ans="the same|same" style="width:85px;" /><span class="teacher-ans">the same</span></span> mean power in a pure resistor as an a.c., then <em>I</em><sub>rms</sub> = <em>I</em><sub>dc</sub>.</li>
-          <li>
+          <li data-zh="交流电 (a.c.) 的 {{43a1}} 周期性反转；直流电 (d.c.) 保持 {{43a2}} 不变（但 {{43a3}} 可以变化）。">An a.c. changes its <span class="blank-wrap"><input class="blank" data-id="43a1" data-ans="direction" style="width:90px;" /><span class="teacher-ans">direction</span></span> periodically; a d.c. keeps the same <span class="blank-wrap"><input class="blank" data-id="43a2" data-ans="direction" style="width:90px;" /><span class="teacher-ans">direction</span></span> (though its <span class="blank-wrap"><input class="blank" data-id="43a3" data-ans="magnitude|size" style="width:95px;" /><span class="teacher-ans">magnitude</span></span> may vary).</li>
+          <li data-zh="每秒周期数 = {{43a4}} (<em>f</em>)；完成一个周期的时间 = {{43a5}} (<em>T</em>)；最大电压值 = {{43a6}} (<em>V</em><sub>p</sub>)。">Cycles per second = <span class="blank-wrap"><input class="blank" data-id="43a4" data-ans="frequency" style="width:95px;" /><span class="teacher-ans">frequency</span></span> (<em>f</em>); duration of one cycle = <span class="blank-wrap"><input class="blank" data-id="43a5" data-ans="period" style="width:80px;" /><span class="teacher-ans">period</span></span> (<em>T</em>); maximum value = <span class="blank-wrap"><input class="blank" data-id="43a6" data-ans="peak value|amplitude" style="width:95px;" /><span class="teacher-ans">peak value</span></span> (<em>V</em><sub>p</sub>).</li>
+          <li data-zh="<strong>均方根值 (r.m.s.)：</strong>若某 {{43b1}} <em>I</em><sub>dc</sub> 在同一纯电阻中产生的功率与该交流电的平均功率 {{43b2}}，则 <em>I</em><sub>rms</sub> = <em>I</em><sub>dc</sub>。"><strong>r.m.s. value:</strong> If a <span class="blank-wrap"><input class="blank" data-id="43b1" data-ans="steady d.c.|steady dc|d.c." style="width:95px;" /><span class="teacher-ans">steady d.c.</span></span> <em>I</em><sub>dc</sub> generates <span class="blank-wrap"><input class="blank" data-id="43b2" data-ans="the same|same" style="width:85px;" /><span class="teacher-ans">the same</span></span> mean power in a pure resistor as an a.c., then <em>I</em><sub>rms</sub> = <em>I</em><sub>dc</sub>.</li>
+          <li data-zh="<strong>正弦交流电公式：</strong><em>P</em><sub>平均</sub> = <em>I</em><sub>rms</sub>²<em>R</em> = <em>V</em><sub>rms</sub>²/<em>R</em> = <em>V</em><sub>rms</sub><em>I</em><sub>rms</sub>；<em>I</em><sub>rms</sub> = <em>I</em><sub>p</sub>/√2；<em>V</em><sub>rms</sub> = <em>V</em><sub>p</sub>/√2。">
             <strong>Sinusoidal a.c. formulas:</strong>
             <div class="math-box">
               <span class="math-var">P</span><sub>mean</sub> = <span class="math-var">I</span><sub>rms</sub><sup>2</sup><span class="math-var">R</span> = <span class="frac"><span class="num"><span class="math-var">V</span><sub>rms</sub><sup>2</sup></span><span class="den"><span class="math-var">R</span></span></span> = <span class="math-var">V</span><sub>rms</sub><span class="math-var">I</span><sub>rms</sub>
@@ -204,18 +193,20 @@
               <span class="math-var">V</span><sub>rms</sub> = <span class="frac"><span class="num"><span class="math-var">V</span><sub>p</sub></span><span class="den">&radic;2</span></span>
             </div>
           </li>
-          <li>Hong Kong mains is sinusoidal a.c. with r.m.s. voltage <span class="blank-wrap"><input class="blank" data-id="43c1" data-ans="220 V|220V" style="width:75px;" /><span class="teacher-ans">220 V</span></span> and frequency 50 Hz.</li>
+          <li data-zh="香港市电为正弦交流电，均方根电压为 {{43c1}}，频率 50 Hz。">Hong Kong mains is sinusoidal a.c. with r.m.s. voltage <span class="blank-wrap"><input class="blank" data-id="43c1" data-ans="220 V|220V" style="width:75px;" /><span class="teacher-ans">220 V</span></span> and frequency 50 Hz.</li>
         </ol>
 
         <div class="quick-check">
           <div class="qc-header">
             <span class="qc-badge">⚡ Quick Check 5</span>
-            <button class="btn btn-sm no-print" data-toggle="c4-qc5-sol">👁️ Show Model Steps</button>
+            <button class="btn btn-sm no-print" data-toggle="c4-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
           </div>
-          <div>A cooker connected to Hong Kong mains (220 V r.m.s.) has a mean power of <strong>2000 W</strong>. Find the maximum instantaneous (peak) current passing through it.</div>
+          <div data-zh="电炉接在香港市电（220 V r.m.s.），平均功率 <strong>2000 W</strong>，求最大瞬时（峰值）电流。">A cooker connected to Hong Kong mains (220 V r.m.s.) has a mean power of <strong>2000 W</strong>. Find the maximum instantaneous (peak) current passing through it.</div>
           <div class="qc-solution">
-            <em>I</em><sub>rms</sub> = <span class="blank-wrap"><input class="blank" data-id="4qc5_1" data-ans="9.09|9.09 A" style="width:70px;" /><span class="teacher-ans">9.09</span></span> A; &nbsp; Peak current <em>I</em><sub>p</sub> = <span class="blank-wrap"><input class="blank" data-id="4qc5_2" data-ans="12.9|12.9 A" style="width:70px;" /><span class="teacher-ans">12.9</span></span> A.
-            <div id="c4-qc5-sol" class="model-sol teacher-reveal hidden">
+            <div data-zh="<em>I</em><sub>rms</sub> = {{4qc5_1}} A；峰值电流 <em>I</em><sub>p</sub> = {{4qc5_2}} A。">
+              <em>I</em><sub>rms</sub> = <span class="blank-wrap"><input class="blank" data-id="4qc5_1" data-ans="9.09|9.09 A" style="width:70px;" /><span class="teacher-ans">9.09</span></span> A; &nbsp; Peak current <em>I</em><sub>p</sub> = <span class="blank-wrap"><input class="blank" data-id="4qc5_2" data-ans="12.9|12.9 A" style="width:70px;" /><span class="teacher-ans">12.9</span></span> A.
+            </div>
+            <div id="c4-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：2000 = 220 × I_rms ⇒ I_rms = 9.09 A ⇒ I_p = 9.09 × √2 = 12.9 A。">
               By P_mean = V_rms I_rms ⇒ 2000 = 220 I_rms ⇒ I_rms = 9.09 A. By I_rms = I_p / √2 ⇒ I_p = 9.09 × √2 = 12.9 A.
             </div>
           </div>
@@ -223,13 +214,14 @@
       </section>
 
       <footer class="ws-footer">
-        <a href="ch3_circuits_in_practice.html" style="color:var(--oxford); font-weight:700; text-decoration:none;">← Prev: Chapter 3</a>
-        <span>Oxford Physics at Work for HKDSE · Book 4 Chapter 4</span>
-        <a href="ch5_magnetic_fields.html" style="color:var(--oxford); font-weight:700; text-decoration:none;">Next: Chapter 5 →</a>
+        <a href="ch3_circuits_in_practice.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一章：第 3 章" data-i18n-mode="inline">← Prev: Chapter 3</a>
+        <span data-zh="牛津 HKDSE 物理 · 第四册 第 4 章" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 4 Chapter 4</span>
+        <a href="ch5_magnetic_fields.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一章：第 5 章 →" data-i18n-mode="inline">Next: Chapter 5 →</a>
       </footer>
     </article>
   </div>
 
+  <script src="i18n_core.js"></script>
   <script src="shared.js"></script>
 </body>
 </html>

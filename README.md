@@ -21,6 +21,7 @@ Complete offline-ready interactive HTML lesson worksheets reconstructed from **O
 
 ## Features
 
+- **3-Mode Instant Language Switcher (`EN` / `中英` / `中文`)**: Switch freely between pure English, Bilingual (side-by-side/stacked English + Chinese), and pure Chinese without losing typed answers; auto-grading accepts English, Simplified Chinese, and Traditional Chinese answers.
 - **Student Mode & Teacher Answer Key Toggle**: Fill-in-the-blank auto-grading with instant red corrections, or one-click Teacher Key mode for classroom projection.
 - **Crisp Vector SVG Diagrams**: Clean, scalable physics diagrams across all 8 chapters.
 - **Interactive Drawing Pads**: Mouse, touch, and Apple Pencil drawing areas for circuit and charge sketching questions.
