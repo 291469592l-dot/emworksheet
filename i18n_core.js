@@ -707,7 +707,30 @@ window.I18N_ANS = {
   "wavefronts": { zh: "波阵面", accept: ["波阵面", "波陣面", "波前"] },
   "wavelength": { zh: "波长", accept: ["波长", "波長"] },
   "white": { zh: "白色 / 白光", accept: ["白", "白色", "白光"] },
-  "x-rays": { zh: "X 射线", accept: ["x射线", "x射線", "x光", "x-rays"] }
+  "x-rays": { zh: "X 射线", accept: ["x射线", "x射線", "x光", "x-rays"] },
+
+  // ===== Book 5: Radioactivity and Nuclear Energy =====
+  "atomic mass unit": { zh: "原子质量单位", accept: ["原子质量单位", "原子質量單位"] },
+  "chain reaction": { zh: "链式反应", accept: ["链式反应", "鏈式反應", "连锁反应", "連鎖反應"] },
+  "critical mass": { zh: "临界质量", accept: ["临界质量", "臨界質量"] },
+  "electron-volt": { zh: "电子伏特", accept: ["电子伏特", "電子伏特", "电子伏", "電子伏", "ev"] },
+  "em": { zh: "电磁", accept: ["电磁", "電磁", "em"] },
+  "escape": { zh: "逸出 / 逃逸", accept: ["逸出", "逃逸", "漏出"] },
+  "fission": { zh: "裂变", accept: ["裂变", "裂變", "核裂变", "核裂變"] },
+  "half-lives": { zh: "半衰期", accept: ["半衰期"] },
+  "heavier": { zh: "较重", accept: ["较重", "較重", "更重"] },
+  "high temperature": { zh: "高温", accept: ["高温", "高溫", "极高温度", "極高溫度"] },
+  "is": { zh: "是 / 会", accept: ["是", "会", "會"] },
+  "lighter": { zh: "较轻", accept: ["较轻", "較輕", "更轻", "更輕"] },
+  "mass numbers": { zh: "质量数", accept: ["质量数", "質量數"] },
+  "neutron": { zh: "中子", accept: ["中子"] },
+  "neutrons": { zh: "中子", accept: ["中子"] },
+  "non-radioactive": { zh: "非放射性", accept: ["非放射性", "无放射性", "無放射性", "不具放射性"] },
+  "nuclear": { zh: "核", accept: ["核", "核能"] },
+  "one": { zh: "一", accept: ["一", "1", "一个", "一個"] },
+  "radioactive": { zh: "放射性", accept: ["放射性"] },
+  "reactors": { zh: "反应堆", accept: ["反应堆", "反應堆", "核反应堆", "核反應堆"] },
+  "slow": { zh: "慢速", accept: ["慢", "慢速", "较慢", "較慢"] }
 };
 
 window.I18N_SVG = {
