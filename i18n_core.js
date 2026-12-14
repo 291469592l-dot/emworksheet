@@ -240,7 +240,32 @@ window.I18N_ANS = {
   "work": { zh: "功", accept: ["功"] },
   "zero": { zh: "零", accept: ["零", "0"] },
   "a.c.": { zh: "交流电 (a.c.)", accept: ["交流", "交流电", "交流電", "ac"] },
-  "d.c.": { zh: "直流电 (d.c.)", accept: ["直流", "直流电", "直流電", "dc"] }
+  "d.c.": { zh: "直流电 (d.c.)", accept: ["直流", "直流电", "直流電", "dc"] },
+  "deflected": { zh: "偏转", accept: ["偏转", "偏轉"] },
+  "total": { zh: "总", accept: ["总", "總", "全部"] },
+  "longer": { zh: "更长", accept: ["更长", "更長", "较长", "較長"] },
+  "thicker": { zh: "更粗", accept: ["更粗", "较粗", "較粗"] },
+  "wider": { zh: "更宽 / 更粗", accept: ["更宽", "更寬", "更粗", "较粗", "較粗"] },
+  "equivalent": { zh: "等效", accept: ["等效"] },
+  "short": { zh: "短路", accept: ["短", "短路"] },
+  "directly": { zh: "直接 / 成正比", accept: ["直接", "正比", "成正比"] },
+  "strengthen": { zh: "增强", accept: ["增强", "增強", "加强", "加強"] },
+  "maximum": { zh: "最大", accept: ["最大"] },
+  "reverse": { zh: "相反", accept: ["相反", "反向"] },
+  "reverses": { zh: "反转", accept: ["反转", "反轉", "反向", "改变", "改變"] },
+  "external": { zh: "外部", accept: ["外", "外部"] },
+  "left-hand": { zh: "左手", accept: ["左手", "左手定则", "左手定則"] },
+  "oppose": { zh: "阻碍", accept: ["阻碍", "阻礙", "抗拒"] },
+  "magnetic flux": { zh: "磁通量", accept: ["磁通量", "磁通"] },
+  "magnetic flux linkage": { zh: "磁通链", accept: ["磁通链", "磁通鏈", "磁链", "磁鏈"] },
+  "numbers of turns": { zh: "匝数", accept: ["匝数", "匝數", "圈数", "圈數"] },
+  "turns": { zh: "匝数", accept: ["匝", "匝数", "匝數", "圈"] },
+  "radius": { zh: "半径", accept: ["半径", "半徑"] },
+  "weaker": { zh: "更弱", accept: ["更弱", "较弱", "較弱"] },
+  "efficiency": { zh: "效率", accept: ["效率"] },
+  "j s-1": { zh: "J s⁻¹", accept: ["j s-1", "j/s", "j s^-1"] },
+  "wb m-2": { zh: "Wb m⁻²", accept: ["wb m-2", "wb/m2", "wb m^-2"] },
+  "e.m.f.": { zh: "电动势", accept: ["电动势", "電動勢", "emf"] }
 };
 
 window.I18N_SVG = {
@@ -271,7 +296,21 @@ window.I18N_SVG = {
   "Step-Up": "升压变压器",
   "Low I → Low I²R": "小电流 → 低 I²R 损耗",
   "Step-Down": "降压变压器",
-  "Homes": "家庭用户"
+  "Homes": "家庭用户",
+  "Neutral point": "中性点",
+  "Dipole (+ and −)": "正负点电荷",
+  "Earthing symbol": "接地符号",
+  "Step 1: Rod near": "步骤1：带电棒靠近",
+  "Step 2: Separate": "步骤2：分开两球",
+  "Step 3: Remove rod": "步骤3：移走带电棒",
+  "Rheostat": "滑动变阻器",
+  "Eureka wire": "康铜电阻丝",
+  "Original messy network": "原始复杂电路",
+  "Circular coil": "圆形线圈",
+  "Slotted plate": "开槽铝片",
+  "Solid plate": "整块铝片",
+  "Closed core (side-by-side)": "闭合铁芯（并排绕法）",
+  "E-I core (concentric)": "E-I 铁芯（同心绕法）"
 };
 
 window.I18N_UI = {

@@ -78,6 +78,40 @@
             <li data-zh="地球相当于大磁铁：地磁 {{51b8}} 极位于地理南极附近。">The Earth behaves like a giant magnet: its magnetic <span class="blank-wrap"><input class="blank" data-id="51b8" data-ans="north|N" style="width:75px;" /><span class="teacher-ans">north</span></span> pole is close to the geographic South Pole.</li>
             <li data-zh="磁场强度又称 {{51b9}} (<em>B</em>)，单位为 {{51b10}} (T)。">Magnetic field strength is also called <span class="blank-wrap"><input class="blank" data-id="51b9" data-ans="magnetic flux density" style="width:165px;" /><span class="teacher-ans">magnetic flux density</span></span> (<em>B</em>), measured in <span class="blank-wrap"><input class="blank" data-id="51b10" data-ans="tesla" style="width:80px;" /><span class="teacher-ans">tesla</span></span> (T).</li>
           </ol>
+
+          <div class="diagram-row" style="margin-top:10px;">
+            <div class="diagram-card">
+              <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="同名磁极（N–N 间存在中性点）" data-i18n-mode="inline">Like Poles (N–N with Neutral Point)</div>
+              <svg viewBox="0 0 300 95" style="max-width:290px;">
+                <rect x="20" y="32" width="56" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+                <text x="48" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">N</text>
+                <rect x="224" y="32" width="56" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+                <text x="252" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">N</text>
+                <g fill="none" stroke="#0f3d7a" stroke-width="1.6">
+                  <path d="M 76 42 Q 134 40 142 10" /><path d="M 76 52 Q 134 54 142 84" />
+                  <path d="M 224 42 Q 166 40 158 10" /><path d="M 224 52 Q 166 54 158 84" />
+                </g>
+                <circle cx="150" cy="47" r="3.5" fill="#c81e1e" />
+                <text x="150" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#c81e1e">Neutral point</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="异名磁极（N–S 间场线连贯）" data-i18n-mode="inline">Unlike Poles (N–S Attraction)</div>
+              <svg viewBox="0 0 300 95" style="max-width:290px;">
+                <rect x="20" y="32" width="56" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+                <text x="48" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">N</text>
+                <rect x="224" y="32" width="56" height="30" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+                <text x="252" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#2563eb">S</text>
+                <g fill="none" stroke="#0f3d7a" stroke-width="1.7">
+                  <line x1="76" y1="47" x2="224" y2="47" />
+                  <path d="M 76 38 Q 150 18 224 38" /><path d="M 76 56 Q 150 76 224 56" />
+                </g>
+                <polygon points="156,47 146,42 146,52" fill="#0f3d7a" />
+                <polygon points="156,28 146,23 146,33" fill="#0f3d7a" />
+                <polygon points="156,66 146,61 146,71" fill="#0f3d7a" />
+              </svg>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -133,6 +167,9 @@
             <li data-zh="{{52a8}} 是长线圈，其内部磁场 {{52a9}}。用 {{52a10}} 手握螺线管，四指顺 {{52a11}} 弯曲，拇指指向 {{52a12}}（即螺线管 {{52a13}} 磁场方向）。">A <span class="blank-wrap"><input class="blank" data-id="52a8" data-ans="solenoid" style="width:90px;" /><span class="teacher-ans">solenoid</span></span> is a long coil. Inside it, the field is <span class="blank-wrap"><input class="blank" data-id="52a9" data-ans="uniform" style="width:85px;" /><span class="teacher-ans">uniform</span></span>. Using the <span class="blank-wrap"><input class="blank" data-id="52a10" data-ans="right" style="width:65px;" /><span class="teacher-ans">right</span></span>-hand grip rule for solenoids, fingers curl along the <span class="blank-wrap"><input class="blank" data-id="52a11" data-ans="current" style="width:80px;" /><span class="teacher-ans">current</span></span> and the thumb points to the <span class="blank-wrap"><input class="blank" data-id="52a12" data-ans="N-pole|north pole" style="width:85px;" /><span class="teacher-ans">N-pole</span></span> (direction of field <span class="blank-wrap"><input class="blank" data-id="52a13" data-ans="inside" style="width:75px;" /><span class="teacher-ans">inside</span></span> the solenoid).</li>
             <li data-zh="多个磁场叠加时，合磁场等于各分磁场的 {{52a14}} 和。">When multiple fields overlap, the resultant field is their <span class="blank-wrap"><input class="blank" data-id="52a14" data-ans="vector" style="width:80px;" /><span class="teacher-ans">vector</span></span> sum.</li>
           </ol>
+          <div class="caution-note" style="margin-bottom:10px;" data-zh="<strong>HKDSE 八个标准方向用语：</strong>① 向上 (upwards) · ② 向下 (downwards) · ③ 向左 (to the left) · ④ 向右 (to the right) · ⑤ 穿入纸面 (into page) · ⑥ 穿出纸面 (out of page) · ⑦ 顺时针 (clockwise) · ⑧ 逆时针 (anticlockwise)。">
+            <strong>Standard HKDSE Direction Terms:</strong> ① upwards · ② downwards · ③ to the left · ④ to the right · ⑤ into page · ⑥ out of page · ⑦ clockwise · ⑧ anticlockwise.
+          </div>
 
           <div class="quick-check">
             <div class="qc-header"><span class="qc-badge">⚡ Quick Check 1 &amp; 2</span></div>
@@ -154,8 +191,12 @@
           <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="电磁铁" data-i18n-mode="inline">Electromagnets</h3></div>
           <ol class="ws-list">
             <li data-zh="通电螺线管相当于可随时开关的 {{52b1}}。">A current-carrying solenoid acts as an <span class="blank-wrap"><input class="blank" data-id="52b1" data-ans="electromagnet" style="width:125px;" /><span class="teacher-ans">electromagnet</span></span> that can be switched on and off.</li>
-            <li data-zh="增强方法：(a) {{52b2}} 电流；(b) {{52b3}} 单位长度匝数；(c) 插入 {{52b4}} 芯。">It can be made stronger by: (a) <span class="blank-wrap"><input class="blank" data-id="52b2" data-ans="increasing" style="width:95px;" /><span class="teacher-ans">increasing</span></span> the current; (b) <span class="blank-wrap"><input class="blank" data-id="52b3" data-ans="increasing" style="width:95px;" /><span class="teacher-ans">increasing</span></span> the number of turns per unit length; (c) inserting a <span class="blank-wrap"><input class="blank" data-id="52b4" data-ans="soft-iron|soft iron" style="width:95px;" /><span class="teacher-ans">soft-iron</span></span> core.</li>
+            <li data-zh="增强方法：(a) {{52b2}} 电流；(b) {{52b3}} 单位长度匝数；(c) 插入 {{52b4}} 芯。应用：电磁起重机、耳机、磁悬浮列车、电铃等。">It can be made stronger by: (a) <span class="blank-wrap"><input class="blank" data-id="52b2" data-ans="increasing" style="width:95px;" /><span class="teacher-ans">increasing</span></span> the current; (b) <span class="blank-wrap"><input class="blank" data-id="52b3" data-ans="increasing" style="width:95px;" /><span class="teacher-ans">increasing</span></span> the number of turns per unit length; (c) inserting a <span class="blank-wrap"><input class="blank" data-id="52b4" data-ans="soft-iron|soft iron" style="width:95px;" /><span class="teacher-ans">soft-iron</span></span> core. Applications: electromagnetic cranes, earphones, maglev trains, electric bells.</li>
           </ol>
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：探究影响电磁铁强弱的因素" data-i18n-mode="inline">Experiment: Factors affecting the strength of an electromagnet</div>
+            <div data-zh="在塑料管内插入软铁芯并绕制 50 匝绝缘铜线圈，串联变阻器与电流表；将铁块置于归零的电子秤上，将电磁铁固定于上方，分别改变 (a) 电流、(b) 同长度内的匝数、(c) 铁芯材料，记录电子秤读数变化。">Insert a soft-iron core into a plastic tube and wind ~50 turns of insulated wire in series with a rheostat and ammeter. Fix above an iron mass on a zeroed electronic balance; vary (a) current, (b) turns per unit length, and (c) core material, and record the balance readings.</div>
+          </div>
         </div>
 
         <div class="part-block">
@@ -165,7 +206,7 @@
             &nbsp;&nbsp;|&nbsp;&nbsp;
             <span data-zh="长螺线管内：" data-i18n-mode="inline">Long solenoid (inside):</span> <span class="math-var">B</span> = <span class="frac"><span class="num">&mu;<sub>0</sub><span class="math-var">NI</span></span><span class="den"><span class="math-var">l</span></span></span> = &mu;<sub>0</sub><span class="math-var">nI</span>
           </div>
-          <p style="margin:6px 0 8px; font-size:13.5px; color:var(--muted);" data-zh="其中 μ₀ = 4π × 10⁻⁷ T m A⁻¹ 为真空磁导率，<em>n = N/l</em> 是单位长度的 {{52c1}}。">where &mu;<sub>0</sub> = 4&pi; × 10<sup>−7</sup> T m A<sup>−1</sup> is the permeability of free space, and <em>n</em> = <em>N</em>/<em>l</em> is the <span class="blank-wrap"><input class="blank" data-id="52c1" data-ans="number of turns" style="width:130px;" /><span class="teacher-ans">number of turns</span></span> per unit length.</p>
+          <p style="margin:6px 0 8px; font-size:13.5px; color:var(--muted);" data-zh="其中 μ₀ = 4π × 10⁻⁷ T m A⁻¹ 为真空磁导率，<em>n = N/l</em> 是单位长度的 {{52c1}}。电流越大，磁场 {{52c2}}；离直导线越远，磁场 {{52c3}}；长螺线管 (<em>r ≪ l</em>) 内部磁场与半径无关，单位长度匝数 {{52c4}}（即线圈间距 {{52c5}}）时磁场更强。">where &mu;<sub>0</sub> = 4&pi; × 10<sup>−7</sup> T m A<sup>−1</sup> is the permeability of free space, and <em>n</em> = <em>N</em>/<em>l</em> is the <span class="blank-wrap"><input class="blank" data-id="52c1" data-ans="number of turns" style="width:130px;" /><span class="teacher-ans">number of turns</span></span> per unit length. A larger current produces a <span class="blank-wrap"><input class="blank" data-id="52c2" data-ans="stronger" style="width:80px;" /><span class="teacher-ans">stronger</span></span> field; farther from a wire the field becomes <span class="blank-wrap"><input class="blank" data-id="52c3" data-ans="weaker" style="width:75px;" /><span class="teacher-ans">weaker</span></span>. Inside a long solenoid (<em>r</em> &ll; <em>l</em>), <em>B</em> is stronger when there are <span class="blank-wrap"><input class="blank" data-id="52c4" data-ans="more" style="width:60px;" /><span class="teacher-ans">more</span></span> turns per unit length (separation <span class="blank-wrap"><input class="blank" data-id="52c5" data-ans="decreases" style="width:85px;" /><span class="teacher-ans">decreases</span></span>).</p>
 
           <div class="quick-check">
             <div class="qc-header">

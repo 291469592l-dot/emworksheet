@@ -137,7 +137,65 @@
               <span class="qc-badge">⚡ Quick Check 3</span>
               <button class="btn btn-sm no-print" data-toggle="c3-qc3-sol" data-zh="👁️ 查看重绘解答" data-i18n-mode="inline">👁️ Show Redrawn Answers</button>
             </div>
-            <div data-zh="每个电阻均为 <strong>2 Ω</strong>，求 A、B 间的等效电阻 <em>R</em><sub>eq</sub>：">Find the equivalent resistance <em>R</em><sub>eq</sub> across A and B when each resistor has resistance <strong>2 &Omega;</strong>:</div>
+            <div data-zh="每个电阻均为 <strong>2 Ω</strong>，先观察下列原始复杂电路，再在画板涂色重绘并求 A、B 间的等效电阻 <em>R</em><sub>eq</sub>：">Find the equivalent resistance <em>R</em><sub>eq</sub> across A and B when each resistor has resistance <strong>2 &Omega;</strong> (colour the nodes and redraw the messy networks below!):</div>
+            <div class="diagram-row" style="margin:8px 0;">
+              <div class="diagram-card">
+                <div style="font-size:12px; font-weight:700; color:#0f3d7a;">(a) Original messy network</div>
+                <svg viewBox="0 0 280 115" style="max-width:260px;">
+                  <!-- A left (x=22), B right (x=258) -->
+                  <line x1="22" y1="58" x2="55" y2="58" stroke="#1e293b" stroke-width="2" />
+                  <text x="12" y="62" font-size="12" font-weight="800" fill="#c81e1e">A</text>
+                  <!-- Top branch: R1 (55..110) - node M (110..155) - R2 (155..210) - B -->
+                  <path d="M 55 58 L 55 30 L 65 30" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <rect x="65" y="19" width="44" height="22" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.6" />
+                  <text x="87" y="34" text-anchor="middle" font-size="11" font-weight="700">R₁</text>
+                  <line x1="109" y1="30" x2="155" y2="30" stroke="#1e293b" stroke-width="2" />
+                  <rect x="155" y="19" width="44" height="22" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.6" />
+                  <text x="177" y="34" text-anchor="middle" font-size="11" font-weight="700">R₂</text>
+                  <path d="M 199 30 L 225 30 L 225 58 L 258 58" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <!-- Middle R3 from A-node to M-node -->
+                  <path d="M 55 58 L 65 58" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <rect x="65" y="47" width="44" height="22" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.6" />
+                  <text x="87" y="62" text-anchor="middle" font-size="11" font-weight="700">R₃</text>
+                  <path d="M 109 58 L 132 58 L 132 30" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <!-- Bottom R4 directly from A-node to B-node -->
+                  <path d="M 55 58 L 55 92 L 118 92" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <rect x="118" y="81" width="44" height="22" rx="4" fill="#fef2f2" stroke="#c81e1e" stroke-width="1.6" />
+                  <text x="140" y="96" text-anchor="middle" font-size="11" font-weight="700">R₄</text>
+                  <path d="M 162 92 L 225 92 L 225 58" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <text x="266" y="62" font-size="12" font-weight="800" fill="#2563eb">B</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <div style="font-size:12px; font-weight:700; color:#0f3d7a;">(b) Original messy network</div>
+                <svg viewBox="0 0 280 115" style="max-width:260px;">
+                  <line x1="20" y1="58" x2="45" y2="58" stroke="#1e293b" stroke-width="2" />
+                  <text x="10" y="62" font-size="12" font-weight="800" fill="#c81e1e">A</text>
+                  <!-- Top: R1 + R2 -->
+                  <path d="M 45 58 L 45 24 L 62 24" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <rect x="62" y="13" width="42" height="22" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.6" />
+                  <text x="83" y="28" text-anchor="middle" font-size="11" font-weight="700">R₁</text>
+                  <line x1="104" y1="24" x2="176" y2="24" stroke="#1e293b" stroke-width="2" />
+                  <rect x="176" y="13" width="42" height="22" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.6" />
+                  <text x="197" y="28" text-anchor="middle" font-size="11" font-weight="700">R₂</text>
+                  <path d="M 218 24 L 235 24 L 235 58 L 258 58" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <!-- Middle: R3 directly A to B -->
+                  <line x1="45" y1="58" x2="118" y2="58" stroke="#1e293b" stroke-width="2" />
+                  <rect x="118" y="47" width="44" height="22" rx="4" fill="#fef2f2" stroke="#c81e1e" stroke-width="1.6" />
+                  <text x="140" y="62" text-anchor="middle" font-size="11" font-weight="700">R₃</text>
+                  <line x1="162" y1="58" x2="235" y2="58" stroke="#1e293b" stroke-width="2" />
+                  <!-- Bottom: R4 + R5 -->
+                  <path d="M 45 58 L 45 92 L 62 92" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <rect x="62" y="81" width="42" height="22" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.6" />
+                  <text x="83" y="96" text-anchor="middle" font-size="11" font-weight="700">R₄</text>
+                  <line x1="104" y1="92" x2="176" y2="92" stroke="#1e293b" stroke-width="2" />
+                  <rect x="176" y="81" width="42" height="22" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.6" />
+                  <text x="197" y="96" text-anchor="middle" font-size="11" font-weight="700">R₅</text>
+                  <path d="M 218 92 L 235 92 L 235 58" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <text x="266" y="62" font-size="12" font-weight="800" fill="#2563eb">B</text>
+                </svg>
+              </div>
+            </div>
             <div style="margin-top:6px;" data-zh="<strong>(a)</strong> R₁ 与 R₃ 并联后再与 R₂ 串联，整体与 R₄ 并联：R₁ 与 R₃ 等效电阻 = {{3qc3a1}} Ω；总等效电阻 <em>R</em><sub>eq</sub> = {{3qc3a2}} Ω。">
               <strong>(a)</strong> Network where R₁ and R₃ share the same pair of nodes (in parallel), connected in series with R₂, and that whole branch is in parallel with R₄:<br/>
               <em>R</em><sub>eq</sub> of R₁ and R₃ = <span class="blank-wrap"><input class="blank" data-id="3qc3a1" data-ans="1|1 ohm" style="width:55px;" /><span class="teacher-ans">1</span></span> &Omega;; Overall <em>R</em><sub>eq</sub> = <span class="blank-wrap"><input class="blank" data-id="3qc3a2" data-ans="1.2|1.2 ohm" style="width:65px;" /><span class="teacher-ans">1.2</span></span> &Omega;.
@@ -173,6 +231,10 @@
 
         <div class="part-block">
           <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="实际电流表与电压表对测量的影响" data-i18n-mode="inline">Effects of practical ammeter and voltmeter</h3></div>
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：电流表与电压表的内阻效应" data-i18n-mode="inline">Experiments: Internal resistance of ammeter &amp; voltmeter</div>
+            <div data-zh="<strong>① 电流表内阻：</strong>1.5 V 电源串联 1 Ω 电阻与电流表，理论电流 <em>I</em> = 1.5 / 1 = {{32ex1}} A（实测值略偏小）。<br/><strong>② 电压表内阻：</strong>3 V 电源接两等阻串联电阻 P、Q，P 两端理论电压 <em>V</em> = {{32ex2}} V（并联电压表后实测读数略偏低）。"><strong>① Ammeter:</strong> Connect 1.5 V battery, 1 Ω resistor and ammeter in series; theoretical current <em>I</em> = 1.5 / 1 = <span class="blank-wrap"><input class="blank" data-id="32ex1" data-ans="1.5|1.5 A" style="width:60px;" /><span class="teacher-ans">1.5</span></span> A (actual reading is lower).<br/><strong>② Voltmeter:</strong> Two equal series resistors across 3 V; theoretical voltage across resistor P = <span class="blank-wrap"><input class="blank" data-id="32ex2" data-ans="1.5|1.5 V" style="width:60px;" /><span class="teacher-ans">1.5</span></span> V (actual voltmeter reading is slightly lower).</div>
+          </div>
           <ol class="ws-list">
             <li data-zh="实际电流表具有非零 {{32a1}} 阻 <em>R</em><sub>A</sub>，会减小电路电流。优良电流表电阻极 {{32a2}}；理想电流表电阻为 {{32a3}}。">A practical ammeter has a non-zero <span class="blank-wrap"><input class="blank" data-id="32a1" data-ans="internal" style="width:85px;" /><span class="teacher-ans">internal</span></span> resistance <em>R</em><sub>A</sub>, which reduces circuit current. A good ammeter has very <span class="blank-wrap"><select class="blank-select" data-id="32a2" data-ans="low"><option value="">--</option><option>high</option><option>low</option></select><span class="teacher-ans">low</span></span> resistance; an ideal ammeter has <span class="blank-wrap"><input class="blank" data-id="32a3" data-ans="zero|0" style="width:65px;" /><span class="teacher-ans">zero</span></span> resistance.</li>
             <li data-zh="实际电压表并联在电阻 P 两端后，组合等效电阻比 <em>R</em><sub>P</sub> {{32a4}}，因此电压表会 {{32a5}} 所测元件两端电压。优良电压表内阻极 {{32a6}}；理想电压表内阻 {{32a7}}。">Connecting a practical voltmeter across resistor P makes their equivalent resistance <span class="blank-wrap"><select class="blank-select" data-id="32a4" data-ans="lower"><option value="">--</option><option>higher</option><option>lower</option></select><span class="teacher-ans">lower</span></span> than <em>R</em><sub>P</sub>, so a voltmeter <span class="blank-wrap"><input class="blank" data-id="32a5" data-ans="reduces|lowers|decreases" style="width:85px;" /><span class="teacher-ans">reduces</span></span> the voltage across the component. A good voltmeter has very <span class="blank-wrap"><select class="blank-select" data-id="32a6" data-ans="high"><option value="">--</option><option>high</option><option>low</option></select><span class="teacher-ans">high</span></span> resistance; an ideal voltmeter has <span class="blank-wrap"><input class="blank" data-id="32a7" data-ans="infinite" style="width:80px;" /><span class="teacher-ans">infinite</span></span> resistance.</li>
@@ -232,6 +294,10 @@
 
         <div class="part-block">
           <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="电源的内阻" data-i18n-mode="inline">Internal resistance of a power source</h3></div>
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：电池内阻演示" data-i18n-mode="inline">Experiment: Internal resistance of battery</div>
+            <div data-zh="先将电压表直接接在 6 V 电池两端记录读数 <em>V</em>₁；再并联一只小灯泡后记录读数 <em>V</em>₂，发现 <em>V</em>₂ &lt; <em>V</em>₁。">Connect a voltmeter directly across a 6-V battery and record <em>V</em>₁; then connect a lamp across the battery and record <em>V</em>₂ — observe <em>V</em>₂ &lt; <em>V</em>₁.</div>
+          </div>
           <ol class="ws-list">
             <li data-zh="电池接上灯泡后，其两端电压会 {{32b1}}，这是由电池的 {{32b2}} 阻 <em>r</em> 引起的。">When a lamp is connected to a battery, the voltage across the battery <span class="blank-wrap"><select class="blank-select" data-id="32b1" data-ans="drops"><option value="">--</option><option>rises</option><option>drops</option></select><span class="teacher-ans">drops</span></span> due to the <span class="blank-wrap"><input class="blank" data-id="32b2" data-ans="internal" style="width:85px;" /><span class="teacher-ans">internal</span></span> resistance <em>r</em> of the battery.</li>
             <li data-zh="电池实际输出电压称为 {{32b3}} 电压：<em>ε = V + Ir</em>。">This actual output voltage is called the <span class="blank-wrap"><input class="blank" data-id="32b3" data-ans="terminal" style="width:85px;" /><span class="teacher-ans">terminal</span></span> voltage: <div class="math-box">&varepsilon; = <span class="math-var">V</span> + <span class="math-var">Ir</span></div></li>

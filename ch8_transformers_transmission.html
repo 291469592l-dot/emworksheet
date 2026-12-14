@@ -82,9 +82,17 @@
             </svg>
           </div>
 
-          <ol class="ws-list">
+          <div class="expt-box" style="margin-bottom:10px;">
+          <div class="expt-title" data-zh="实验：模拟高压输电（12 V d.c. vs 12 V a.c. vs 1:20 升降压）" data-i18n-mode="inline">Experiment: Transmission of electricity</div>
+          <div data-zh="搭建带两盏灯的模型输电线，分别通 12 V d.c. 与 12 V a.c. 比较灯亮度（远端灯很暗）；再在发电端加 1:20 升压变压器、用户端加 20:1 降压变压器，观察远端灯恢复明亮，直观验证高压交流输电大幅减小损耗！">Set up model transmission cables with two lamps; compare lamp brightness using 12 V d.c., 12 V a.c., and then 12 V a.c. stepped up (1:20) at the station and stepped down (20:1) at the consumer — observe the consumer lamp glows brightly!</div>
+        </div>
+        <ol class="ws-list">
             <li data-zh="变压器在软铁芯上绕有 {{81a1}} 个独立线圈：接交流电源的 {{81a2}} 线圈，以及接负载的 {{81a3}} 线圈。">A transformer has <span class="blank-wrap"><input class="blank" data-id="81a1" data-ans="two|2" style="width:60px;" /><span class="teacher-ans">two</span></span> separate coils on a soft-iron core: the <span class="blank-wrap"><input class="blank" data-id="81a2" data-ans="primary" style="width:85px;" /><span class="teacher-ans">primary</span></span> coil (connected to a.c. supply) and the <span class="blank-wrap"><input class="blank" data-id="81a3" data-ans="secondary" style="width:95px;" /><span class="teacher-ans">secondary</span></span> coil (connected to a load).</li>
-            <li data-zh="原线圈中的交流电产生变化的 {{81a4}}，从而在副线圈中感应出交变电动势。">An alternating current in the primary produces a varying <span class="blank-wrap"><input class="blank" data-id="81a4" data-ans="magnetic field|magnetic flux" style="width:125px;" /><span class="teacher-ans">magnetic field</span></span>, which induces an alternating e.m.f. in the secondary.</li>
+            <li data-zh="原线圈中的交流电产生变化的 {{81a4}}，从而在副线圈中感应出交变电动势，其大小取决于两线圈的 {{81a5}}。">An alternating current in the primary produces a varying <span class="blank-wrap"><input class="blank" data-id="81a4" data-ans="magnetic field|magnetic flux" style="width:125px;" /><span class="teacher-ans">magnetic field</span></span>, which induces an alternating e.m.f. in the secondary whose size depends on the <span class="blank-wrap"><input class="blank" data-id="81a5" data-ans="numbers of turns|turns ratio" style="width:130px;" /><span class="teacher-ans">numbers of turns</span></span> of the two coils.</li>
+            <div class="expt-box" style="margin:8px 0;">
+              <div class="expt-title" data-zh="实验：验证电压比与匝数比" data-i18n-mode="inline">Experiment: Voltage ratio and turns ratio</div>
+              <div data-zh="在软铁芯上绕制 20 匝原线圈与 60 匝副线圈，原线圈经滑动变阻器接交流电源，用交流电压表分别测 <em>V</em><sub>p</sub> 和 <em>V</em><sub>s</sub>，再更换不同副线圈匝数重复测量，验证 <em>V</em><sub>p</sub>/<em>V</em><sub>s</sub> ≈ <em>N</em><sub>p</sub>/<em>N</em><sub>s</sub>。">Wind 20 primary turns and 60 secondary turns on a soft-iron core. Connect the primary to an a.c. supply via a rheostat and measure <em>V</em><sub>p</sub> and <em>V</em><sub>s</sub> with a.c. voltmeters; repeat with different secondary turns to verify <em>V</em><sub>p</sub>/<em>V</em><sub>s</sub> &approx; <em>N</em><sub>p</sub>/<em>N</em><sub>s</sub>.</div>
+            </div>
             <li data-zh="无漏磁（使用 {{81b1}}）时：<em>V_p / V_s = N_p / N_s</em>；理想变压器 <em>V_p I_p = V_s I_s</em>；效率 <em>η = (V_s I_s)/(V_p I_p) × 100%</em>。">
               With no magnetic flux leakage (using <span class="blank-wrap"><input class="blank" data-id="81b1" data-ans="soft-iron cores|soft iron cores|soft-iron core" style="width:130px;" /><span class="teacher-ans">soft-iron cores</span></span>):
               <div class="math-box">
@@ -107,7 +115,31 @@
         </div>
 
         <div class="part-block">
-          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="实际变压器的功率损耗与效率" data-i18n-mode="inline">Power loss &amp; efficiency in practical transformers</h3></div>
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="防漏磁绕法、实际损耗与效率" data-i18n-mode="inline">Flux-trapping designs, power loss &amp; efficiency</h3></div>
+          <div class="diagram-row" style="margin-bottom:10px;">
+            <div class="diagram-card">
+              <div style="font-size:12px; font-weight:700; color:#0f3d7a;" data-zh="(a) 闭合矩形软铁芯（磁通闭合回路）" data-i18n-mode="inline">(a) Closed core (side-by-side)</div>
+              <svg viewBox="0 0 240 85" style="max-width:220px;">
+                <rect x="45" y="14" width="150" height="58" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+                <rect x="72" y="28" width="96" height="30" rx="2" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+                <rect x="38" y="24" width="38" height="38" rx="3" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.8" />
+                <text x="57" y="47" text-anchor="middle" font-size="11" font-weight="800" fill="#c81e1e">P</text>
+                <rect x="164" y="24" width="38" height="38" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+                <text x="183" y="47" text-anchor="middle" font-size="11" font-weight="800" fill="#2563eb">S</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <div style="font-size:12px; font-weight:700; color:#0f3d7a;" data-zh="(b) E-I 铁芯（原副线圈同心套绕中柱，防漏磁最佳）" data-i18n-mode="inline">(b) E-I core (concentric)</div>
+              <svg viewBox="0 0 240 85" style="max-width:220px;">
+                <rect x="35" y="14" width="170" height="58" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+                <rect x="56" y="26" width="44" height="34" rx="2" fill="#ffffff" stroke="#475569" stroke-width="1.5" />
+                <rect x="140" y="26" width="44" height="34" rx="2" fill="#ffffff" stroke="#475569" stroke-width="1.5" />
+                <rect x="94" y="22" width="52" height="42" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+                <rect x="103" y="29" width="34" height="28" rx="3" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.8" />
+                <text x="120" y="47" text-anchor="middle" font-size="10.5" font-weight="800" fill="#c81e1e">P/S</text>
+              </svg>
+            </div>
+          </div>
           <table class="ws-table">
             <thead>
               <tr><th data-zh="损耗来源" data-i18n-mode="inline">Source of Loss</th><th data-zh="原理说明" data-i18n-mode="inline">Explanation</th><th data-zh="改进措施" data-i18n-mode="inline">Measure to Reduce Loss</th></tr>
@@ -179,6 +211,10 @@
           </svg>
         </div>
 
+        <div class="expt-box" style="margin-bottom:10px;">
+          <div class="expt-title" data-zh="实验：模拟高压输电（12 V d.c. vs 12 V a.c. vs 1:20 升降压）" data-i18n-mode="inline">Experiment: Transmission of electricity</div>
+          <div data-zh="搭建带两盏灯的模型输电线，分别通 12 V d.c. 与 12 V a.c. 比较灯亮度（远端灯很暗）；再在发电端加 1:20 升压变压器、用户端加 20:1 降压变压器，观察远端灯恢复明亮，直观验证高压交流输电大幅减小损耗！">Set up model transmission cables with two lamps; compare lamp brightness using 12 V d.c., 12 V a.c., and then 12 V a.c. stepped up (1:20) at the station and stepped down (20:1) at the consumer — observe the consumer lamp glows brightly!</div>
+        </div>
         <ol class="ws-list">
           <li data-zh="采用 {{82a1}} 电压输电可减小电缆电流 <em>I</em>，大幅降低电缆损耗 (<em>P</em><sub>loss</sub> = <em>I</em>²<em>R</em>)。">Cable power loss (<em>P</em><sub>loss</sub> = <em>I</em><sup>2</sup><em>R</em>) is drastically reduced when electricity is transmitted at a <span class="blank-wrap"><input class="blank" data-id="82a1" data-ans="high" style="width:70px;" /><span class="teacher-ans">high</span></span> voltage (making cable current <em>I</em> small).</li>
           <li data-zh="输电采用 {{82a2}}，因为便于用变压器在发电厂 {{82b1}}、在用户端 {{82b2}}，经由 {{82b3}} 分配电力。"><span class="blank-wrap"><select class="blank-select" data-id="82a2" data-ans="a.c."><option value="">--</option><option>a.c.</option><option>d.c.</option></select><span class="teacher-ans">a.c.</span></span> is used because its voltage can be stepped <span class="blank-wrap"><select class="blank-select" data-id="82b1" data-ans="up"><option value="">--</option><option>up</option><option>down</option></select><span class="teacher-ans">up</span></span> at power stations and stepped <span class="blank-wrap"><select class="blank-select" data-id="82b2" data-ans="down"><option value="">--</option><option>up</option><option>down</option></select><span class="teacher-ans">down</span></span> near consumers via the <span class="blank-wrap"><input class="blank" data-id="82b3" data-ans="grid system" style="width:105px;" /><span class="teacher-ans">grid system</span></span>.</li>
