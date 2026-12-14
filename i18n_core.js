@@ -265,7 +265,28 @@ window.I18N_ANS = {
   "efficiency": { zh: "效率", accept: ["效率"] },
   "j s-1": { zh: "J s⁻¹", accept: ["j s-1", "j/s", "j s^-1"] },
   "wb m-2": { zh: "Wb m⁻²", accept: ["wb m-2", "wb/m2", "wb m^-2"] },
-  "e.m.f.": { zh: "电动势", accept: ["电动势", "電動勢", "emf"] }
+  "e.m.f.": { zh: "电动势", accept: ["电动势", "電動勢", "emf"] },
+  "a downward": { zh: "向下的", accept: ["向下", "向下的", "朝下", "朝下的"] },
+  "an upward": { zh: "向上的", accept: ["向上", "向上的", "朝上", "朝上的"] },
+  "changing": { zh: "变化的", accept: ["变化", "變化", "变化的", "變化的", "交变", "交變"] },
+  "coulomb’s constant": { zh: "库仑常数", accept: ["库仑常数", "庫侖常數", "静电力常量", "靜電力常量"] },
+  "demagnetization": { zh: "去磁", accept: ["去磁", "消磁", "退磁"] },
+  "drops back": { zh: "落回原位", accept: ["落回", "落回原位", "掉回", "回落"] },
+  "fleming's left-hand": { zh: "弗莱明左手", accept: ["弗莱明左手", "弗萊明左手", "左手"] },
+  "fleming’s left-hand": { zh: "弗莱明左手", accept: ["弗莱明左手", "弗萊明左手", "左手"] },
+  "fleming's left-hand rule": { zh: "弗莱明左手定则", accept: ["弗莱明左手定则", "弗萊明左手定則", "左手定则", "左手定則"] },
+  "fleming’s left-hand rule": { zh: "弗莱明左手定则", accept: ["弗莱明左手定则", "弗萊明左手定則", "左手定则", "左手定則"] },
+  "heated": { zh: "发热", accept: ["发热", "發熱", "受热", "受熱", "变热", "變熱"] },
+  "increases (↑)": { zh: "增大 (↑)", accept: ["增大", "增加", "变大", "變大", "上升", "↑"] },
+  "keeps changing": { zh: "不断变化", accept: ["不断变化", "不斷變化", "持续变化", "持續變化", "一直变化", "一直變化"] },
+  "magnets": { zh: "磁铁", accept: ["磁铁", "磁鐵", "磁体", "磁體"] },
+  "north pole": { zh: "北极 (N 极)", accept: ["北极", "北極", "n极", "n極", "n"] },
+  "perpendicular distance": { zh: "垂直距离", accept: ["垂直距离", "垂直距離"] },
+  "still works": { zh: "仍然成立", accept: ["仍然成立", "依然成立", "仍成立", "仍适用", "仍適用", "仍然适用", "仍然適用"] },
+  "uniform circular": { zh: "匀速圆周", accept: ["匀速圆周", "勻速圓周", "等速率圆周", "等速率圓周"] },
+  "up-left (in plane)": { zh: "左上方（纸面内）", accept: ["左上方", "左上", "纸面内左上方", "紙面內左上方"] },
+  "watts": { zh: "瓦特", accept: ["瓦特", "瓦"] },
+  "wire": { zh: "导线", accept: ["导线", "導線", "电线", "電線"] }
 };
 
 window.I18N_SVG = {
